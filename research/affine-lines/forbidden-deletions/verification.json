@@ -1,0 +1,28 @@
+{
+  "freshReplay": {
+    "python": "3.13.13",
+    "node": "24.22.1",
+    "elapsedSeconds": 90.92,
+    "result": "All expected counts and digests matched."
+  },
+  "independentPartitionComparison": {
+    "nonuniformRows": 365100,
+    "unmarkedClasses": 307280,
+    "firstOccurrenceUint32LESha256": "02d4b9dad8157f641e783761d001394d18096c44d6451c7521d35cfc33b6f5dc",
+    "fullArraysEqual": true,
+    "independent24ByteKeyStreamSha256": "d344b480b9c216ad63ea45a74ce5a1b5cbf3405d3462e2cacde1dfe0a9268413",
+    "independent28ByteKeyStreamSha256": "e2a546319f99345d8b36dbdac10a7c33defc1ebe613510f8ec825c8b4362e3ce"
+  },
+  "independentMarkingCheck": {
+    "nonuniformMarkingOrbits": 3071408,
+    "nonuniformOrbitCountHistogram": {
+      "3": 3,
+      "4": 50,
+      "6": 63,
+      "7": 273,
+      "10": 306891
+    },
+    "uniformMarkingOrbits": 1802,
+    "uniformClasses": 183
+  }
+}

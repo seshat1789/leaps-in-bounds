@@ -1,0 +1,12 @@
+{
+  "parents": 274,
+  "simpleExtensions": 365722,
+  "nonuniformExtensions": 365100,
+  "nonuniformProjectiveClasses": 307280,
+  "uniformProjectiveClasses": 183,
+  "suffixStreamSha256": "325d3f1ece8a63089d267a105e9b3eb9c018ee499216d472ddd3acb6fdb397e1",
+  "firstOccurrenceUint32LESha256": "02d4b9dad8157f641e783761d001394d18096c44d6451c7521d35cfc33b6f5dc",
+  "affineUpperBound": 947440294,
+  "nonuniformMarkingOrbits": 3071408,
+  "uniformMarkingOrbits": 1802
+}
