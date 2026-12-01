@@ -1,0 +1,14 @@
+{
+  "internal": 5,
+  "extensions": [
+    192,
+    192,
+    384,
+    192,
+    192
+  ],
+  "pairs": 1327104,
+  "passed": 3480,
+  "normalizer_orbits": 27,
+  "classes": 27
+}

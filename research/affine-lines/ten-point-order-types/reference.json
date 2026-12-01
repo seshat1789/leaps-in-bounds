@@ -1,0 +1,25 @@
+{
+  "order_types": 3941113122,
+  "connected_projective_symmetry_classes": 53999,
+  "group_orders": {
+    "2": 52732,
+    "3": 810,
+    "4": 350,
+    "5": 17,
+    "6": 62,
+    "8": 9,
+    "10": 8,
+    "12": 7,
+    "18": 1,
+    "20": 1,
+    "24": 1,
+    "60": 1
+  },
+  "uniform_symmetric": 2319,
+  "connected_identity": "354687766157/90",
+  "projective_defect": "4906637/180",
+  "nonidentity_topes": "12414733/90",
+  "fixed_free_involutions": "8164/5",
+  "fixed_free_order_five": "87/5",
+  "near_pencil": 1
+}

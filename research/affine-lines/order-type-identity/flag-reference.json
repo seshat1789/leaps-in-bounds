@@ -1,0 +1,40 @@
+{
+  "9": {
+    "weightedFlags": "1423518569/96",
+    "nearContribution": "11/32",
+    "connectedMass": "66089015/144",
+    "connectedIdentity": "2201366819/144",
+    "weightedContributionsByFlatSize": {
+      "2": "93303183/8",
+      "3": "8848628/3",
+      "4": "418869/2",
+      "5": "6316",
+      "6": "745/6",
+      "7": "3",
+      "8": "7/32"
+    },
+    "normalizedFlagSha256": {
+      "eight": "2c25f7117017d02a4e423e2b66af0876ec9f05cc18f934abb6d82f1e3d28ace6"
+    }
+  },
+  "10": {
+    "weightedFlags": "1384541966867/360",
+    "nearContribution": "25/72",
+    "connectedMass": "17104548943/180",
+    "connectedIdentity": "354687766157/90",
+    "weightedContributionsByFlatSize": {
+      "2": "24308710415/8",
+      "3": "755681736",
+      "4": "50363406",
+      "5": "6489776/5",
+      "6": "106825/6",
+      "7": "201",
+      "8": "7/2",
+      "9": "2/9"
+    },
+    "normalizedFlagSha256": {
+      "positive": "fa6ba128604eccd157ae75bd9040d6a6486c4892220e4a8b76fc979ff4869dbb",
+      "negative": "c6d525d16594532f64a54ddce46b8e2ea484d36a0ebc9cd9e771f83209b1640b"
+    }
+  }
+}

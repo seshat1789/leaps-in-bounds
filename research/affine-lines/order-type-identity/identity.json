@@ -1,0 +1,29 @@
+{
+  "9": {
+    "projectives": 461053,
+    "rankThreeMarkedMass": "66089019/16",
+    "rankThreeMarkedFaceMass": "2201366883/16",
+    "connectedMass": "66089015/144",
+    "connectedIdentity": "2201366819/144",
+    "connectedDefect": "302473/144",
+    "nearOrbits": 1,
+    "crudeInterval": [
+      15287271,
+      15364989
+    ],
+    "directOrbits": 15296266
+  },
+  "10": {
+    "projectives": 95052532,
+    "rankThreeMarkedMass": "34209097895/36",
+    "rankThreeMarkedFaceMass": "709375532395/18",
+    "connectedMass": "17104548943/180",
+    "connectedIdentity": "354687766157/90",
+    "connectedDefect": "4906637/180",
+    "nearOrbits": 1,
+    "crudeInterval": [
+      3940975181,
+      3942229098
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "n": 9,
+  "sum": 15296266,
+  "near": {
+    "name": "positive",
+    "i": 460778,
+    "F": 16,
+    "group": 32,
+    "orbits": 1
+  },
+  "groupTotals": {
+    "1": {
+      "classes": 456965,
+      "faces": 15222222,
+      "orbits": 15222222
+    },
+    "2": {
+      "classes": 3829,
+      "faces": 125415,
+      "orbits": 71387
+    },
+    "3": {
+      "classes": 150,
+      "faces": 4993,
+      "orbits": 1741
+    },
+    "4": {
+      "classes": 57,
+      "faces": 1706,
+      "orbits": 548
+    },
+    "6": {
+      "classes": 41,
+      "faces": 1333,
+      "orbits": 320
+    },
+    "8": {
+      "classes": 4,
+      "faces": 119,
+      "orbits": 25
+    },
+    "12": {
+      "classes": 3,
+      "faces": 85,
+      "orbits": 11
+    },
+    "16": {
+      "classes": 1,
+      "faces": 33,
+      "orbits": 5
+    },
+    "18": {
+      "classes": 1,
+      "faces": 37,
+      "orbits": 5
+    },
+    "24": {
+      "classes": 1,
+      "faces": 24,
+      "orbits": 1
+    },
+    "32": {
+      "classes": 1,
+      "faces": 16,
+      "orbits": 1
+    }
+  }
+}

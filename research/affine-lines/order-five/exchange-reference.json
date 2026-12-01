@@ -1,0 +1,114 @@
+{
+  "classes": 27,
+  "pairs": 1056900,
+  "by_class": [
+    {
+      "key": "f1b48d248d246db4ba36363ce0121206023e4eeaa2361200",
+      "exchanges": 36300
+    },
+    {
+      "key": "f1b48d248d246db5ba36363ce0661206023e4eeabd871200",
+      "exchanges": 33075
+    },
+    {
+      "key": "f1b48d248d246db5ba483f4a07181812ecb448e1eaaa11a4",
+      "exchanges": 33075
+    },
+    {
+      "key": "f1b48d248d246db6ba36363ce0ba1206023e4eead8d81200",
+      "exchanges": 36300
+    },
+    {
+      "key": "f1b48d24a17d85b5b7361adee06608e7028f4ee150d83006",
+      "exchanges": 30000
+    },
+    {
+      "key": "f1b48d24b5b736b5ba3fc04906153eb5e3ab3fda30aa1159",
+      "exchanges": 30000
+    },
+    {
+      "key": "f1b4a212a26337b5b487d84807473e14a4ab4a4a48b114a7",
+      "exchanges": 36300
+    },
+    {
+      "key": "f2008d3ea22336a24b38da4e3518f0bc02edf0f2f0f018a2",
+      "exchanges": 39675
+    },
+    {
+      "key": "f200a150a20500a29902d83ce708ea063eddea50ded812b4",
+      "exchanges": 39675
+    },
+    {
+      "key": "f200a1f0a2511aa2cf1ad83c9f08ea1814e0e150a2d81808",
+      "exchanges": 39675
+    },
+    {
+      "key": "f200a1f0a2511aa2cf1ad8de9f08ea4e08e0e150a4d8f012",
+      "exchanges": 39675
+    },
+    {
+      "key": "f200a1f1a25a1aabcf1ad8459f08ea1814e9e150a2d81808",
+      "exchanges": 36300
+    },
+    {
+      "key": "f200a200a20000a2000002d80000aadaf2000006501ad800",
+      "exchanges": 43200
+    },
+    {
+      "key": "f200a200a20000a200081ad80008e0f2f20036a4d8ea4e08",
+      "exchanges": 43200
+    },
+    {
+      "key": "f200a200a20000a208f2f2363600a2d80202000608000038",
+      "exchanges": 43200
+    },
+    {
+      "key": "f200a200a20000a248eaea501af2f21aa4f2f2f2d8ea50aa",
+      "exchanges": 43200
+    },
+    {
+      "key": "f200a200a20000a2a236d8501af2f218a4eaf2f2f0f20012",
+      "exchanges": 43200
+    },
+    {
+      "key": "f200a200a20008a2021abcd802e0f2f2f2a2f2ecf2f2f2f0",
+      "exchanges": 43200
+    },
+    {
+      "key": "f200a200a2001aa202bcf2d806504e4e1aa2f2ecf2f2f2a2",
+      "exchanges": 43200
+    },
+    {
+      "key": "f200a200a202f2a208f21a3602f2aaa4da001af04e1a4ae0",
+      "exchanges": 43200
+    },
+    {
+      "key": "f200a201a2ab36abead8de45f048481850e9ecdaa2d84800",
+      "exchanges": 39675
+    },
+    {
+      "key": "f200a201a2abd8abead8d845f04848181ae9eca4a2d84e00",
+      "exchanges": 39675
+    },
+    {
+      "key": "f200a201a2abd8abead8d8e7f048484e02e9eca4a4d8ba1a",
+      "exchanges": 39675
+    },
+    {
+      "key": "f200a208a2081aa2081a1ad802aaaadaf200184e501adaf2",
+      "exchanges": 43200
+    },
+    {
+      "key": "f200a247bd4eecdb3ebaba4d1af2f21af2d8efe0ea4ae050",
+      "exchanges": 39675
+    },
+    {
+      "key": "f200bd50d847bad84fec38eb1af2f2f2a4bdf2dee0f00850",
+      "exchanges": 39675
+    },
+    {
+      "key": "f200bd50d847bad84fec4aeb1af250eca4bdf2f2e0f00850",
+      "exchanges": 39675
+    }
+  ]
+}

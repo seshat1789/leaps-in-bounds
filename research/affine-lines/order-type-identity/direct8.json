@@ -1,0 +1,48 @@
+{
+  "n": 8,
+  "sum": 122508,
+  "near": {
+    "name": "eight",
+    "i": 4889,
+    "F": 14,
+    "group": 28,
+    "orbits": 1
+  },
+  "groupTotals": {
+    "1": {
+      "classes": 4469,
+      "faces": 116502,
+      "orbits": 116502
+    },
+    "2": {
+      "classes": 386,
+      "faces": 9923,
+      "orbits": 5738
+    },
+    "4": {
+      "classes": 27,
+      "faces": 658,
+      "orbits": 229
+    },
+    "8": {
+      "classes": 5,
+      "faces": 123,
+      "orbits": 28
+    },
+    "14": {
+      "classes": 1,
+      "faces": 29,
+      "orbits": 5
+    },
+    "16": {
+      "classes": 1,
+      "faces": 29,
+      "orbits": 5
+    },
+    "28": {
+      "classes": 1,
+      "faces": 14,
+      "orbits": 1
+    }
+  }
+}
