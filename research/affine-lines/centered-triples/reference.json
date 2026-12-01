@@ -1,0 +1,59 @@
+{
+  "2": {
+    "1": {
+      "verified": 5303971,
+      "coordinate_stream_sha256": "5cd3222841abaa4c4161a744d97952021b736ee27fe375fef8937d7e8fe8afba"
+    },
+    "2": {
+      "verified": 307118,
+      "coordinate_stream_sha256": "6ddae27da18c6f0d87fd9b66f1eed3d51ae72096fe052d10f4fc878a063ebd05"
+    },
+    "3": {
+      "verified": 1142,
+      "coordinate_stream_sha256": "f1ce33f2605a26b2e6b276b449dd5f7230f7c587ad349251fd7cf1477275d7b7"
+    },
+    "classes": 5612231,
+    "markings": 56108530,
+    "orders": {
+      "1": 5608786,
+      "2": 3445
+    },
+    "mass": "11221017/2"
+  },
+  "3": {
+    "1": {
+      "verified": 1531980,
+      "coordinate_stream_sha256": "fd9eb5486429fdecbc73c786fc686f5c220ac775a7c2f353435ccaa1310ded96"
+    },
+    "2": {
+      "verified": 26400,
+      "coordinate_stream_sha256": "791c5f062a52faf07d9fed7b17e772fd1bd581b9a4fbc667f2de30c1ab3c86e8"
+    },
+    "classes": 1558380,
+    "markings": 15580186,
+    "orders": {
+      "1": 1557510,
+      "2": 805,
+      "3": 61,
+      "6": 4
+    },
+    "mass": "3115867/2"
+  },
+  "4": {
+    "1": {
+      "verified": 113562,
+      "coordinate_stream_sha256": "d32b2a65e1f44567520a8a6a96911252b48eafcefddb981149877fdc9293be80"
+    },
+    "2": {
+      "verified": 252,
+      "coordinate_stream_sha256": "3dd0f40c93f237af2981834a7e8f3e7ac46803e19551c83afeb4592aed974137"
+    },
+    "classes": 113814,
+    "markings": 1136168,
+    "orders": {
+      "1": 113321,
+      "2": 493
+    },
+    "mass": "227135/2"
+  }
+}
