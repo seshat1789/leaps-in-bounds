@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "rows": 3063511,
+  "verified": 3063511,
+  "unresolved": 0,
+  "marking_orbits": 30631558,
+  "fast": 3055464,
+  "medium": 8047,
+  "deep": 0,
+  "rejected_floating_candidates": 1,
+  "canonical_records_sha256": "7a2bb50e2fa0332a34d4fe0094e0aa0c3a75a57d25621329951820ce95d6f704",
+  "coordinates_sha256": "73bc43678923984e6054a57c87de1ba6800f0d86a0c2427a815672d2c2018387",
+  "seconds": 193.43
+}

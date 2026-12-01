@@ -1,0 +1,10 @@
+{
+  "parents": 27700,
+  "signedOccurrences": 16388462,
+  "abstract": 2720633,
+  "markings": 27192398,
+  "eligible": 2717254,
+  "eligibleMarkings": 27158685,
+  "abstractSha256": "5be26f0d02b1838bf2f073e594c8c3454097ac6163cc3a27ac5cc155c27fce23",
+  "eligibleSha256": "39d7130d3fac98d2f73b50aa9a7cf790d195fa0a1cf3afe5fb0cfbc8c557eefe"
+}

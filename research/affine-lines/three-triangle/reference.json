@@ -1,0 +1,37 @@
+{
+  "census": {
+    "abstract": {
+      "classes": 3070402,
+      "markings": 30700392,
+      "groups": {
+        "1": 3069556,
+        "2": 724,
+        "3": 122
+      },
+      "sha256": "75bd635365343384c2d311c9f68d5f8dcd48ad1a9b0a84b074553242f4f11fb5"
+    },
+    "forbidden": {
+      "classes": 6891,
+      "markings": 68834,
+      "groups": {
+        "1": 6877,
+        "2": 4,
+        "3": 10
+      },
+      "sha256": "6084c812c5ddf89830cce580461b9547bc3e81ca4e9cb6412e04ebbc27cedc00"
+    },
+    "eligible": {
+      "classes": 3063511,
+      "markings": 30631558,
+      "groups": {
+        "1": 3062679,
+        "2": 720,
+        "3": 112
+      },
+      "sha256": "7a2bb50e2fa0332a34d4fe0094e0aa0c3a75a57d25621329951820ce95d6f704"
+    }
+  },
+  "raw": 9238118,
+  "parents": 54239,
+  "real_projective_mass": "9189229/3"
+}
