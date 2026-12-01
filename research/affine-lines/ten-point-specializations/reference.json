@@ -1,0 +1,94 @@
+{
+  "uniformSeeds": 242,
+  "additionalClasses": 113433,
+  "additionalMarkings": 1132021,
+  "nonuniformClasses": 421027,
+  "nonrealizableClasses": 420713,
+  "realizableClasses": 314,
+  "nonrealizableMarkings": 4203429,
+  "realizableMarkings": 2848,
+  "upperAfter": 946108464,
+  "byLargestFlat": [
+    {
+      "tested": 0,
+      "bfp": 0,
+      "displacement": 0,
+      "unproved": 0,
+      "newClasses": 0,
+      "markings": 0
+    },
+    {
+      "tested": 0,
+      "bfp": 0,
+      "displacement": 0,
+      "unproved": 0,
+      "newClasses": 0,
+      "markings": 0
+    },
+    {
+      "tested": 0,
+      "bfp": 0,
+      "displacement": 0,
+      "unproved": 0,
+      "newClasses": 0,
+      "markings": 0
+    },
+    {
+      "tested": 1134606,
+      "bfp": 1134277,
+      "displacement": 0,
+      "unproved": 329,
+      "newClasses": 92358,
+      "markings": 921570
+    },
+    {
+      "tested": 628352,
+      "bfp": 593049,
+      "displacement": 34524,
+      "unproved": 779,
+      "newClasses": 20868,
+      "markings": 208405
+    },
+    {
+      "tested": 6144,
+      "bfp": 6138,
+      "displacement": 0,
+      "unproved": 6,
+      "newClasses": 207,
+      "markings": 2046
+    },
+    {
+      "tested": 1472,
+      "bfp": 0,
+      "displacement": 0,
+      "unproved": 1472,
+      "newClasses": 0,
+      "markings": 0
+    },
+    {
+      "tested": 0,
+      "bfp": 0,
+      "displacement": 0,
+      "unproved": 0,
+      "newClasses": 0,
+      "markings": 0
+    },
+    {
+      "tested": 72,
+      "bfp": 0,
+      "displacement": 0,
+      "unproved": 72,
+      "newClasses": 0,
+      "markings": 0
+    },
+    {
+      "tested": 2420,
+      "bfp": 0,
+      "displacement": 0,
+      "unproved": 2420,
+      "newClasses": 0,
+      "markings": 0
+    }
+  ],
+  "sortedKeyAndMarkSha256": "e22a8d050e2c03a537b784467688ede143874c7a9e6a6c582416754803777497"
+}

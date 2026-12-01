@@ -1,0 +1,67 @@
+{
+  "independent_classes": {
+    "start": 0,
+    "stop": 242,
+    "candidates": 1773066,
+    "direct": 1733464,
+    "directional": 1766687,
+    "both": 1732163,
+    "accepted": 1767988,
+    "newRowsBeyondTriangleBFP": 633711,
+    "combinedClasses": 420713,
+    "newClasses": 113433,
+    "newMarkings": 1132021,
+    "seconds": 190.13
+  },
+  "unresolved_before_coordinates": {
+    "candidates": 1773066,
+    "direct": 1733464,
+    "directionalOnly": 34524,
+    "failedBoth": 5078,
+    "acceptedElsewhere": 36,
+    "oldOccurrences": 29,
+    "novelOccurrences": 5042,
+    "allFailedClasses": 337,
+    "novelClasses": 314,
+    "novelMarked": 2848,
+    "hist": {
+      "3": {
+        "classes": 81,
+        "occurrences": 329,
+        "marked": 722
+      },
+      "4": {
+        "classes": 55,
+        "occurrences": 743,
+        "marked": 434
+      },
+      "5": {
+        "classes": 1,
+        "occurrences": 6,
+        "marked": 2
+      },
+      "6": {
+        "classes": 174,
+        "occurrences": 1472,
+        "marked": 1677
+      },
+      "8": {
+        "classes": 2,
+        "occurrences": 72,
+        "marked": 11
+      },
+      "9": {
+        "classes": 1,
+        "occurrences": 2420,
+        "marked": 2
+      }
+    },
+    "seconds": 4.519
+  },
+  "independent_canonical_records": {
+    "record_bytes": 26,
+    "rows": 420713,
+    "sha256": "cdea9b9344a9de025d0fc7ca7156d4710a7ecaa1ab81d3e23a030d70175b7547"
+  },
+  "coordinate_witness_sha256": "1f40a12582c3f39ab97a5d3bdd147c4fe0bb08085b58f0968a46faa3b37585db"
+}
