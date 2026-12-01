@@ -1,0 +1,28 @@
+{
+  "abstract": {
+    "projective": 118,
+    "markings": 1112,
+    "chamberOrbits": 3726
+  },
+  "historicalNonreal": {
+    "projective": 7,
+    "markings": 70,
+    "chamberOrbits": 230
+  },
+  "labelledSuffixes": 220,
+  "perlesParentFMMIndex": 456115,
+  "realSuffixes": 206,
+  "rejectedSuffixes": 14,
+  "necessarilyIrrational": {
+    "projective": 111,
+    "markings": 1042,
+    "chamberOrbits": 3496
+  },
+  "newNonreal": 0,
+  "sha256": {
+    "types.jsonl": "ac0c97b57ee128e28d57e4dbc0c376f3e3603fd96529ca2c662e945c809ee5eb",
+    "extensions.tsv": "ff5cf2ef86f9c3b60e5efcf6680b439b29ca7b79d4b37c04c93e01abb0a173f1",
+    "overlap.json": "2a1223c797372b2dac2343948787ef20a7c7860431bc5f9868d3d115f66e770b",
+    "chamber-control.txt": "4d1d24e7147289ae8c36479d1c2a6571abcdf51d27163d9f4b46744398db518b"
+  }
+}

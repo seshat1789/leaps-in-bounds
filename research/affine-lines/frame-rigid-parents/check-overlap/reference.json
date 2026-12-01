@@ -1,0 +1,51 @@
+{
+  "historicalRows": 420713,
+  "signedComparisons": 29,
+  "all": {
+    "projective": 29,
+    "markings": 275,
+    "chamberOrbits": 896
+  },
+  "old": {
+    "projective": 29,
+    "markings": 275,
+    "chamberOrbits": 896
+  },
+  "new": {
+    "projective": 0,
+    "markings": 0,
+    "chamberOrbits": 0
+  },
+  "newRows": [],
+  "matchedSourceKeys": [
+    "0758d8ce428579a39d5effe29e1a",
+    "d75879cf4d91d3c1d2d7e1e29817",
+    "df8e57b5e080e20698d76f6fa201",
+    "e056fd64b6bc721029dd0982e219",
+    "e056fd64b6bc7b57a7da9c464101",
+    "e06306e291e2485795d7e25a9311",
+    "e097ca674178066749da55849209",
+    "e097ca674a8f29c187d0557dc21a",
+    "e18edfdf405687dcf63ff2e24400",
+    "e194dc4340a59db8d4e0ef999600",
+    "e194dc673d1a32626cd6fb96c21a",
+    "e197dc4340a59db8d4e0ef999600",
+    "e197dc673d1a32626cd6fb96c21a",
+    "e197dcf23d7812b8d4e0d4924101",
+    "e20783620068820740cadff09901",
+    "e26e845791e251d8bcd62760e911",
+    "e2e18a9cda0987dd36b032e5571a",
+    "e2e18aedddd4dfdc1bb032bee61a",
+    "e2e2572a80781506eee115f80c09",
+    "e2e2572add1cdf8987d715f4bf1a",
+    "e2e257b5e080e2067dd76f665101",
+    "e2e257b5e080e20698d76f6fa201",
+    "e2f472bd33063ff729d007e9741a",
+    "e2f472bd400d1cbdebda07f09300",
+    "e2f472f733eeca513d56e9042e01",
+    "e2f784e533efc2f72950b606b81a",
+    "efdfe2d3e14c8a051bb1ebe6ae1a",
+    "efe18aa5e1e2573062d820975100",
+    "efe18ab2e126573062d820975100"
+  ]
+}

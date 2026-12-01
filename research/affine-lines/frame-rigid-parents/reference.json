@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "id": 456114,
+      "total": 224,
+      "real": 196,
+      "impossible": 28
+    },
+    {
+      "id": 457601,
+      "total": 192,
+      "real": 136,
+      "impossible": 56
+    },
+    {
+      "id": 458864,
+      "total": 196,
+      "real": 168,
+      "impossible": 28
+    }
+  ],
+  "classes": 29,
+  "marks": 275
+}
