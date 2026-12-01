@@ -1,0 +1,65 @@
+{
+  "lower": 3721254499,
+  "upper": 3924160291,
+  "abstract": 3941113122,
+  "independent": {
+    "upper": 3924160291,
+    "lower": 3721254499,
+    "uniformReal": 14309547,
+    "excludedOrderTypes": [
+      10635,
+      16942196
+    ],
+    "nonuniformExcludedClasses": 420713,
+    "nonuniformExcludedMarkings": 4203429,
+    "symmetricExclusions": 914,
+    "nonuniformSymmetricInvariants": 897,
+    "independentlyCheckedChamberControls": 53999,
+    "profiles": 96,
+    "integerScale": 720,
+    "nearPencil": 1
+  },
+  "complete_sector_exclusions": {
+    "atMostTwoRich": {
+      "provedDistinct": 15396,
+      "classifiedNonreal": 15396,
+      "symmetricJoined": 87
+    },
+    "longFlat": {
+      "provedDistinct": 207,
+      "classifiedNonreal": 207,
+      "symmetricJoined": 3
+    },
+    "linear0": {
+      "provedDistinct": 242,
+      "classifiedNonreal": 242,
+      "symmetricJoined": 17
+    },
+    "linear1": {
+      "provedDistinct": 2452,
+      "classifiedNonreal": 2452,
+      "symmetricJoined": 19
+    },
+    "linear2": {
+      "provedDistinct": 11700,
+      "classifiedNonreal": 11700,
+      "symmetricJoined": 32
+    },
+    "linear3": {
+      "provedDistinct": 33425,
+      "classifiedNonreal": 33425,
+      "symmetricJoined": 78
+    },
+    "linear4": {
+      "provedDistinct": 63322,
+      "classifiedNonreal": 63322,
+      "symmetricJoined": 88
+    }
+  },
+  "sha256": {
+    "nonreal_words": "7e8e5badf31471a23d8131572cb9573393074cb3025d3c8e8ad0c87cce2deda6",
+    "mass_table": "64d63e12314eba56c77db6a34e1cabf1b5cbcc5549e6fd3eada439ab3f463737",
+    "symmetric": "9dcac6a4c08af1a8fe0cd4bf6424e82e360801d2af80387fab7f35b9b23bef9f",
+    "uniform_words": "b0b5c104068a4a5bdb4df640c4608c107fa102a03fade4ea5846eec398cfadf7"
+  }
+}

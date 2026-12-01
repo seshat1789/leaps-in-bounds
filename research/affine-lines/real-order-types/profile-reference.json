@@ -1,0 +1,452 @@
+{
+  "rows": [
+    {
+      "sizes": [],
+      "zeros": 0,
+      "F": 46,
+      "projective": [
+        312114,
+        242
+      ],
+      "chamberIdentifications": [
+        47697,
+        497
+      ],
+      "real": 14309547,
+      "nonreal": 10635,
+      "abstract": 14320182
+    },
+    {
+      "sizes": [
+        3
+      ],
+      "zeros": 1,
+      "F": 45,
+      "projective": [
+        2437321,
+        2452
+      ],
+      "chamberIdentifications": [
+        30295,
+        465
+      ],
+      "real": 109649150,
+      "nonreal": 109875,
+      "abstract": 109759025
+    },
+    {
+      "sizes": [
+        3,
+        3
+      ],
+      "zeros": 2,
+      "F": 44,
+      "projective": [
+        8329485,
+        11700
+      ],
+      "chamberIdentifications": [
+        128108,
+        636
+      ],
+      "real": 366369232,
+      "nonreal": 514164,
+      "abstract": 366883396
+    },
+    {
+      "sizes": [
+        3,
+        3,
+        3
+      ],
+      "zeros": 3,
+      "F": 43,
+      "projective": [
+        16324303,
+        33425
+      ],
+      "chamberIdentifications": [
+        81822,
+        1766
+      ],
+      "real": 701863207,
+      "nonreal": 1435509,
+      "abstract": 703298716
+    },
+    {
+      "sizes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "zeros": 4,
+      "F": 42,
+      "projective": [
+        20328706,
+        63322
+      ],
+      "chamberIdentifications": [
+        139654,
+        1935
+      ],
+      "real": 853665998,
+      "nonreal": 2657589,
+      "abstract": 856323587
+    },
+    {
+      "sizes": [
+        4
+      ],
+      "zeros": 4,
+      "F": 43,
+      "projective": [
+        183709,
+        99
+      ],
+      "chamberIdentifications": [
+        25248,
+        92
+      ],
+      "real": 7874239,
+      "nonreal": 4165,
+      "abstract": 7878404
+    },
+    {
+      "sizes": [
+        4,
+        3
+      ],
+      "zeros": 5,
+      "F": 42,
+      "projective": [
+        1116470,
+        887
+      ],
+      "chamberIdentifications": [
+        16698,
+        200
+      ],
+      "real": 46875042,
+      "nonreal": 37054,
+      "abstract": 46912096
+    },
+    {
+      "sizes": [
+        4,
+        4
+      ],
+      "zeros": 8,
+      "F": 40,
+      "projective": [
+        34117,
+        13
+      ],
+      "chamberIdentifications": [
+        8126,
+        46
+      ],
+      "real": 1356554,
+      "nonreal": 474,
+      "abstract": 1357028
+    },
+    {
+      "sizes": [
+        5
+      ],
+      "zeros": 10,
+      "F": 40,
+      "projective": [
+        7488,
+        1
+      ],
+      "chamberIdentifications": [
+        1834,
+        32
+      ],
+      "real": 297686,
+      "nonreal": 8,
+      "abstract": 297694
+    },
+    {
+      "sizes": [
+        5,
+        3
+      ],
+      "zeros": 11,
+      "F": 39,
+      "projective": [
+        37786,
+        2
+      ],
+      "chamberIdentifications": [
+        432,
+        0
+      ],
+      "real": 1473222,
+      "nonreal": 78,
+      "abstract": 1473300
+    },
+    {
+      "sizes": [
+        5,
+        4
+      ],
+      "zeros": 14,
+      "F": 37,
+      "projective": [
+        1898,
+        0
+      ],
+      "chamberIdentifications": [
+        550,
+        0
+      ],
+      "real": 69676,
+      "nonreal": 0,
+      "abstract": 69676
+    },
+    {
+      "sizes": [
+        5,
+        5
+      ],
+      "zeros": 20,
+      "F": 34,
+      "projective": [
+        24,
+        0
+      ],
+      "chamberIdentifications": [
+        191,
+        0
+      ],
+      "real": 625,
+      "nonreal": 0,
+      "abstract": 625
+    },
+    {
+      "sizes": [
+        6
+      ],
+      "zeros": 20,
+      "F": 36,
+      "projective": [
+        239,
+        0
+      ],
+      "chamberIdentifications": [
+        782,
+        0
+      ],
+      "real": 7822,
+      "nonreal": 0,
+      "abstract": 7822
+    },
+    {
+      "sizes": [
+        6,
+        3
+      ],
+      "zeros": 21,
+      "F": 35,
+      "projective": [
+        828,
+        0
+      ],
+      "chamberIdentifications": [
+        456,
+        0
+      ],
+      "real": 28524,
+      "nonreal": 0,
+      "abstract": 28524
+    },
+    {
+      "sizes": [
+        6,
+        4
+      ],
+      "zeros": 24,
+      "F": 33,
+      "projective": [
+        29,
+        0
+      ],
+      "chamberIdentifications": [
+        21,
+        0
+      ],
+      "real": 936,
+      "nonreal": 0,
+      "abstract": 936
+    },
+    {
+      "sizes": [
+        6,
+        5
+      ],
+      "zeros": 30,
+      "F": 30,
+      "projective": [
+        1,
+        0
+      ],
+      "chamberIdentifications": [
+        21,
+        0
+      ],
+      "real": 9,
+      "nonreal": 0,
+      "abstract": 9
+    },
+    {
+      "sizes": [
+        7
+      ],
+      "zeros": 35,
+      "F": 31,
+      "projective": [
+        8,
+        0
+      ],
+      "chamberIdentifications": [
+        56,
+        0
+      ],
+      "real": 192,
+      "nonreal": 0,
+      "abstract": 192
+    },
+    {
+      "sizes": [
+        7,
+        3
+      ],
+      "zeros": 36,
+      "F": 30,
+      "projective": [
+        17,
+        0
+      ],
+      "chamberIdentifications": [
+        82,
+        0
+      ],
+      "real": 428,
+      "nonreal": 0,
+      "abstract": 428
+    },
+    {
+      "sizes": [
+        7,
+        4
+      ],
+      "zeros": 39,
+      "F": 28,
+      "projective": [
+        1,
+        0
+      ],
+      "chamberIdentifications": [
+        20,
+        0
+      ],
+      "real": 8,
+      "nonreal": 0,
+      "abstract": 8
+    },
+    {
+      "sizes": [
+        8
+      ],
+      "zeros": 56,
+      "F": 25,
+      "projective": [
+        1,
+        0
+      ],
+      "chamberIdentifications": [
+        15,
+        0
+      ],
+      "real": 10,
+      "nonreal": 0,
+      "abstract": 10
+    },
+    {
+      "sizes": [
+        8,
+        3
+      ],
+      "zeros": 57,
+      "F": 24,
+      "projective": [
+        1,
+        0
+      ],
+      "chamberIdentifications": [
+        16,
+        0
+      ],
+      "real": 8,
+      "nonreal": 0,
+      "abstract": 8
+    },
+    {
+      "sizes": [
+        9
+      ],
+      "zeros": 84,
+      "F": 18,
+      "projective": [
+        1,
+        0
+      ],
+      "chamberIdentifications": [
+        17,
+        0
+      ],
+      "real": 1,
+      "nonreal": 0,
+      "abstract": 1
+    }
+  ],
+  "atMostTwoRich": {
+    "real": 548312911,
+    "nonreal": 676453,
+    "abstract": 548989364
+  },
+  "atMostFourZeros": {
+    "real": 2053731373,
+    "nonreal": 4731937,
+    "abstract": 2058463310
+  },
+  "provenance": "Two-flat exhaustive census grouped across meeting and disjoint rows. Three-triple counts from the five classified projective group histograms and the independently joined signed exclusions. Four-triple census comprises fourteen shapes with integer witnesses. Signed obstruction membership in complete sectors audited in the supplied lower receipt. Each connected symmetric class contributes F minus its chamber orbit count to identifications. The disconnected near-pencil has one affine chart orbit.",
+  "inputs": {
+    "two": {
+      "file": "reference.json",
+      "sha256": "e42cadf4ebe891f80c8ea04fc188f1bb6b4d0517e4117148286991262d6cebbe"
+    },
+    "four": {
+      "file": "complete.json",
+      "sha256": "fbd974483eb65a0e5991da03b0891e6a7b78c38842c4526974fc6916a5d44b7b"
+    },
+    "three": {
+      "file": "shape-inputs.json",
+      "sha256": "78a837493f1a995cccd155d94ab6dc3c98370e3dd20aebb8433af34be6742f65"
+    },
+    "symmetric": {
+      "file": "symmetric.jsonl",
+      "sha256": "9dcac6a4c08af1a8fe0cd4bf6424e82e360801d2af80387fab7f35b9b23bef9f"
+    },
+    "exclusions": {
+      "file": "text-result.json",
+      "sha256": "9a266c2d437530b96f3d568a789e77c5e3b52343e4f11114b0066636488c2895"
+    },
+    "lower": {
+      "file": "lower-final.json",
+      "sha256": "307c6566c78b97a50e7a7d97f53907b5d61d1cae6a7f958e02d72fbb3d93dc7f"
+    }
+  }
+}
