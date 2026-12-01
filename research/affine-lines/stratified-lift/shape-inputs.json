@@ -1,0 +1,411 @@
+[
+  {
+    "shape": "one triple",
+    "package": "one-triple",
+    "triangles": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "canonical_key": "800000000000000000000000000000",
+    "degrees": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previous_markings": 19946991,
+    "real_markings": 24367151,
+    "real_mass": "14619397/6",
+    "group_orders": {
+      "1": 2435822,
+      "2": 1468,
+      "3": 30,
+      "6": 1
+    }
+  },
+  {
+    "shape": "two intersecting triples",
+    "package": "centered-triples",
+    "triangles": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        4
+      ]
+    ],
+    "canonical_key": "810000000000000000000000000000",
+    "degrees": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previous_markings": 47165306,
+    "real_markings": 56108530,
+    "real_mass": "11221017/2",
+    "group_orders": {
+      "1": 5608786,
+      "2": 3445
+    }
+  },
+  {
+    "shape": "two disjoint triples",
+    "package": "two-disjoint",
+    "triangles": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ]
+    ],
+    "canonical_key": "800010000000000000000000000000",
+    "degrees": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previous_markings": 22635924,
+    "real_markings": 27158685,
+    "real_mass": "2715612",
+    "group_orders": {
+      "1": 2713982,
+      "2": 3248,
+      "4": 24
+    }
+  },
+  {
+    "shape": "three centered triples",
+    "package": "centered-triples",
+    "triangles": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        5,
+        6
+      ]
+    ],
+    "canonical_key": "810000020000000000000000000000",
+    "degrees": [
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "previous_markings": 13472341,
+    "real_markings": 15580186,
+    "real_mass": "3115867/2",
+    "group_orders": {
+      "1": 1557510,
+      "2": 805,
+      "3": 61,
+      "6": 4
+    }
+  },
+  {
+    "shape": "three disjoint triples",
+    "package": "three-disjoint",
+    "triangles": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "canonical_key": "800010000000000000001000000000",
+    "degrees": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "previous_markings": 1899595,
+    "real_markings": 2244985,
+    "real_mass": "224454",
+    "group_orders": {
+      "1": 224233,
+      "2": 411,
+      "3": 45,
+      "6": 3
+    }
+  },
+  {
+    "shape": "triangle",
+    "package": "three-triangle",
+    "triangles": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "canonical_key": "440800000000000000000000000000",
+    "degrees": [
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previous_markings": 26391611,
+    "real_markings": 30631558,
+    "real_mass": "9189229/3",
+    "group_orders": {
+      "1": 3062679,
+      "2": 720,
+      "3": 112
+    }
+  },
+  {
+    "shape": "three mixed triples",
+    "package": "three-mixed",
+    "triangles": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7
+      ]
+    ],
+    "canonical_key": "810000000000010000000000000000",
+    "degrees": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "previous_markings": 29693346,
+    "real_markings": 34852918,
+    "real_mass": "6970461/2",
+    "group_orders": {
+      "1": 3484924,
+      "2": 613
+    }
+  },
+  {
+    "shape": "four centered triples",
+    "package": "centered-triples",
+    "triangles": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        0,
+        7,
+        8
+      ]
+    ],
+    "canonical_key": "810000020000000000040000000000",
+    "degrees": [
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "previous_markings": 1019176,
+    "real_markings": 1136168,
+    "real_mass": "227135/2",
+    "group_orders": {
+      "1": 113321,
+      "2": 493
+    }
+  },
+  {
+    "shape": "four collinear points",
+    "package": "four-collinear",
+    "triangles": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "canonical_key": "f00000000000000000000000000000",
+    "degrees": [
+      3,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "previous_markings": 1548558,
+    "real_markings": 1832014,
+    "real_mass": "183031",
+    "group_orders": {
+      "1": 182365,
+      "2": 1320,
+      "4": 24
+    }
+  },
+  {
+    "shape": "three-triple path",
+    "package": "three-path",
+    "triangles": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        3,
+        5,
+        6
+      ]
+    ],
+    "canonical_key": "810000010000000000000000000000",
+    "degrees": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "previous_markings": 68540400,
+    "real_markings": 79916134,
+    "real_mass": "7991471",
+    "group_orders": {
+      "1": 7990759,
+      "2": 1424
+    }
+  }
+]

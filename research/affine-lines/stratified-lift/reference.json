@@ -1,0 +1,51 @@
+{
+  "nine": 868501384,
+  "previous": {
+    "one triple": 19946991,
+    "two intersecting triples": 47165306,
+    "two disjoint triples": 22635924,
+    "three centered triples": 13472341,
+    "three disjoint triples": 1899595,
+    "triangle": 26391611,
+    "three mixed triples": 29693346,
+    "four centered triples": 1019176,
+    "four collinear points": 1548558,
+    "three-triple path": 68540400
+  },
+  "exact": {
+    "one triple": 24367151,
+    "two intersecting triples": 56108530,
+    "two disjoint triples": 27158685,
+    "three centered triples": 15580186,
+    "three disjoint triples": 2244985,
+    "triangle": 30631558,
+    "three mixed triples": 34852918,
+    "four centered triples": 1136168,
+    "four collinear points": 1832014,
+    "three-triple path": 79916134
+  },
+  "upper_dimensions": {
+    "mass": "308634584602081/14784",
+    "terms": [
+      229180325469,
+      53610155048600,
+      143959441455229795,
+      75480356828740,
+      25337307613882487,
+      29546415622518046
+    ],
+    "buckets": 109808,
+    "lower": [
+      229638889382,
+      75525795717106,
+      29552496860410836
+    ]
+  },
+  "lower": [
+    868501384,
+    229638889382,
+    75525795717106,
+    29552496860410836
+  ],
+  "table_sha256": "5e9aadd06e5d73ebdc8d74c5fdc203fb622b997c43d3d9573ace9d40c76377c9"
+}
