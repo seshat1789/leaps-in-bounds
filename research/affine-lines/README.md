@@ -19,4 +19,6 @@ PYTHONPATH=scripts python -c 'import sys; from certificates.streaming import cou
 
 The expected result is `(4147003, 4132604)`. For the bounds on nine to twelve lines, follow the [placement-count instructions](affine_line_bounds/README.md).
 
+The five irrational affine charts can be checked directly from the [Perles incidence calculation](perles-charts.md).
+
 OpenAI Codex with GPT-6.2 Astra researchers prepared the scripts. The cited authors supplied the projective classification and realizations.
