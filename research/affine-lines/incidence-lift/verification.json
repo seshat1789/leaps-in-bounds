@@ -1,0 +1,12 @@
+{
+  "tenPointShapesChecked": 4905,
+  "placementRolesChecked": 557385,
+  "manifestSha256": "413d06c54187d97ff0cee8dff954aa00c6106c40f3b8dc27f64dd7a2cd742f05",
+  "tableSha256": "8f6c3eb590735454516463f2ba8aeeb6e6c70a5ad1a2c0ad218beecdc9147a80",
+  "scripts": {
+    "lift.py": "c7008ee24f5c493bdcd93551722a9429d2fef838453e8678c48d1d9a6532807d",
+    "check_geometry.py": "b87e91136253f0798e1b166624ad01c8fa593a30044fdcfaaf6b25fcaf9461e6"
+  },
+  "sourceParents": 460777,
+  "freshDirectoryReplay": true
+}
