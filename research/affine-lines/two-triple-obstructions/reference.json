@@ -1,0 +1,25 @@
+{
+  "seedProofArchiveSHA256": "f930ab72772e853ccb2eb0231382dbcce3b8b7cffe718203fc7784833259ccfb",
+  "classification": {
+    "tested": 18954,
+    "classes": 11700,
+    "positive": {
+      "classes": 8009,
+      "markings": 80034
+    },
+    "negative": {
+      "classes": 312,
+      "markings": 3120
+    },
+    "disjoint": {
+      "classes": 3379,
+      "markings": 33713
+    },
+    "surviving": 18954
+  },
+  "outputSHA256": {
+    "positive.bin": "ecf6e1a5474bb04073da1cfbaf1ccf4b76723adce2752f56d777555a53c53cf5",
+    "negative.bin": "1fcfd5f127e2155ab7a8f2fe3a5f0c702881f9c0787302d1b03b28a222ee3e67",
+    "disjoint.bin": "7da8794263727464d6ed5e18f9bd1356eab735dc114d627963e90332185f23ed"
+  }
+}

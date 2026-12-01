@@ -1,0 +1,36 @@
+{
+  "seedProofArchiveSHA256": "f930ab72772e853ccb2eb0231382dbcce3b8b7cffe718203fc7784833259ccfb",
+  "classification": {
+    "tested": {
+      "3": 7557,
+      "4": 1386
+    },
+    "surviving": {
+      "3": 7557,
+      "4": 1386
+    },
+    "classes": 4453,
+    "star3-positive": {
+      "classes": 3814,
+      "markings": 38059
+    },
+    "star3-negative": {
+      "classes": 68,
+      "markings": 662
+    },
+    "star4-positive": {
+      "classes": 569,
+      "markings": 5686
+    },
+    "star4-negative": {
+      "classes": 2,
+      "markings": 20
+    }
+  },
+  "outputSHA256": {
+    "star3-positive.bin": "1645466ce1b1f5f8cd9006e78a78b03fc564bc1ed06f99e3dc35b336d93de7e4",
+    "star3-negative.bin": "de92c65cb8b471a016b5428af41e48051bec8285e163557976d60e102aa9e395",
+    "star4-positive.bin": "1bda2e207487945233ed1a6d287af1f9ee01be6cbb8db087cbb137f580f36963",
+    "star4-negative.bin": "74d572179a37afeeef79f826baadee47989a2b5d7cd2aae04c905a0ee8ac45d9"
+  }
+}
