@@ -1,0 +1,107 @@
+{
+  "completedBatches": 57,
+  "classStreamSourceSHA": "fbd974483eb65a0e5991da03b0891e6a7b78c38842c4526974fc6916a5d44b7b",
+  "certificatesSHA256": "ff0aee240c6b6ad8a716dceb247023e2af86104a986b79d0ccd37dc1d89f4fa5",
+  "classes": 20328706,
+  "marks": 203255819,
+  "shapes": {
+    "00012479ac": {
+      "input": 1138899,
+      "rational": 1138899,
+      "marks": 11388900,
+      "unresolved": 0,
+      "mass": "1138889"
+    },
+    "00112468ad": {
+      "input": 4469392,
+      "rational": 4469392,
+      "marks": 44693176,
+      "unresolved": 0,
+      "mass": "4469299"
+    },
+    "011224488f": {
+      "input": 113814,
+      "rational": 113814,
+      "marks": 1136168,
+      "unresolved": 0,
+      "mass": "227135/2"
+    },
+    "011224489e": {
+      "input": 1946923,
+      "rational": 1946923,
+      "marks": 19469230,
+      "unresolved": 0,
+      "mass": "1946923"
+    },
+    "111224488e": {
+      "input": 94424,
+      "rational": 94424,
+      "marks": 943410,
+      "unresolved": 0,
+      "mass": "565805/6"
+    },
+    "00012569ac": {
+      "input": 1461532,
+      "rational": 1461532,
+      "marks": 14610232,
+      "unresolved": 0,
+      "mass": "1460896"
+    },
+    "01112468ac": {
+      "input": 742161,
+      "rational": 742161,
+      "marks": 7421532,
+      "unresolved": 0,
+      "mass": "2226457/3"
+    },
+    "01122449ac": {
+      "input": 552562,
+      "rational": 552562,
+      "marks": 5525512,
+      "unresolved": 0,
+      "mass": "552550"
+    },
+    "01122458ac": {
+      "input": 3331843,
+      "rational": 3331843,
+      "marks": 33309510,
+      "unresolved": 0,
+      "mass": "3330728"
+    },
+    "11122448ac": {
+      "input": 483471,
+      "rational": 483471,
+      "marks": 4834130,
+      "unresolved": 0,
+      "mass": "966797/2"
+    },
+    "00003569ac": {
+      "input": 72092,
+      "rational": 72092,
+      "marks": 720319,
+      "unresolved": 0,
+      "mass": "864221/12"
+    },
+    "00112469ac": {
+      "input": 3831367,
+      "rational": 3831367,
+      "marks": 38313670,
+      "unresolved": 0,
+      "mass": "3831367"
+    },
+    "00123458ac": {
+      "input": 1908106,
+      "rational": 1908106,
+      "marks": 19071528,
+      "unresolved": 0,
+      "mass": "1906963"
+    },
+    "112234488c": {
+      "input": 182120,
+      "rational": 182120,
+      "marks": 1818502,
+      "unresolved": 0,
+      "mass": "727305/4"
+    }
+  }
+}

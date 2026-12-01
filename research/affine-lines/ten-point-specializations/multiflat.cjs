@@ -1,6 +1,6 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const [modules,parentsPath,seedsPath,witnessPath,outPath]=process.argv.slice(2);
+const [modules,parentsPath,seedsPath,witnessPath,outPath,wordsPath]=process.argv.slice(2);
 const {setBracket,labels,colex,projectiveClass}=require(path.resolve(modules,'canonical.cjs'));
 const {enumerate,pairs}=require(path.resolve(modules,'extensions.cjs'));
 const triples=colex(labels,3), oldTriples=colex(labels.slice(0,9),3);
@@ -77,6 +77,7 @@ function longestLine(M){
         m=Math.max(m,labels.filter(k=>M[100*i+10*j+k]===0).length);
     return m;
 }
+const words=wordsPath?fs.openSync(wordsPath,'w'):null;
 const known=previous(), found=new Map(), provedAll=new Map(), uniform=new Set();
 const witnesses=new Map(), seenReal=new Set(), deferred=new Set();
 for(const line of fs.readFileSync(witnessPath,'utf8').trim().split(/\r?\n/)){
@@ -113,6 +114,10 @@ for(const seed of seeds){
             const {key,markingOrbits}=classify(M,largest);
             if(proved){
                 if(witnesses.has(key))throw Error('Obstruction conflicts with coordinates');
+                if(words!==null&&!provedAll.has(key)){
+                    const signed=triples.map(([a,b,c])=>'-0+'[1+M[100*a+10*b+c]]).join('');
+                    fs.writeSync(words,signed+' '+markingOrbits+'\n');
+                }
                 provedAll.set(key,markingOrbits);
                 if(!known.has(key)&&!found.has(key)){
                     found.set(key,markingOrbits);
@@ -132,6 +137,7 @@ for(const key of [...found.keys()].sort()){hash.update(Buffer.from(key,'utf16le'
 const marks=stages.reduce((s,t)=>s+t.markings,0);
 if(seenReal.size!==witnesses.size || [...deferred].some(k=>!provedAll.has(k)))
     throw Error('Some realizable representatives or specializations remain unmatched');
+if(words!==null)fs.closeSync(words);
 const provedMarks=[...provedAll.values()].reduce((s,n)=>s+n,0);
 const realMarks=[...witnesses.values()].reduce((s,n)=>s+n,0);
 const result={uniformSeeds:uniform.size,additionalClasses:found.size,additionalMarkings:marks,
