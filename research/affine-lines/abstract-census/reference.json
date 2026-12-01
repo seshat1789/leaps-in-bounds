@@ -1,0 +1,46 @@
+{
+  "eight": {
+    "parents": 4890,
+    "raw": 4329162,
+    "rawUniform": 47490,
+    "correction": 194224,
+    "correctionUniform": 8878,
+    "marked": 4134938,
+    "markedUniform": 38612,
+    "rawSHA256": "fdfc50c588a9af8633cfa93b3e42df38f29c9c69e0c26a657e1da8b0ba22ff60",
+    "actionsSHA256": "e505edb797dee73eb1a675bf6718e36a8c4b533941cba3dc3ef41d7cba44e827",
+    "symmetricSHA256": "b250a9c823d42d6d37a7279966ad180e2d556176edfc6b8955b0b13094d3946c"
+  },
+  "positive": {
+    "parents": 460779,
+    "raw": 954119998,
+    "rawUniform": 3186569,
+    "correction": 4147811,
+    "correctionUniform": 73119,
+    "marked": 949972187,
+    "markedUniform": 3113450,
+    "rawSHA256": "c2f0ff79c08ba162723d7d3a9f923270ee87ce6b6b5df60415cd5d4511ce0256",
+    "actionsSHA256": "bef6911dede89d95dcf8b811f7cbd41c40dbd0918a64c53858c761e942a279d5",
+    "symmetricSHA256": "2bb0bea47125c06a13507ee2eb7b5bd4f36925d8e99cc529a9b1b0a9175f6a4e"
+  },
+  "negative": {
+    "parents": 274,
+    "raw": 365722,
+    "rawUniform": 622,
+    "correction": 23699,
+    "correctionUniform": 412,
+    "marked": 342023,
+    "markedUniform": 210,
+    "rawSHA256": "0601f9c53ad4ee39a94834c9d8845ec436f45d85cdc4684dc3af04402da72d77",
+    "actionsSHA256": "147a55fa314ba5a9bca2a4cb3641d130b73d23cc7bac43a1f261449c5f58825f",
+    "symmetricSHA256": "6114c1e0382cf39856b59a9dfa7491cfd2526912cf247b3b2864e619d7e9e932"
+  },
+  "affineEight": {
+    "total": 4134940,
+    "uniform": 38612
+  },
+  "affineNine": {
+    "total": 950314212,
+    "uniform": 3113660
+  }
+}

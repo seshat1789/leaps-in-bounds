@@ -1,0 +1,24 @@
+{
+  "eight": {
+    "rows": 4890,
+    "raw": 4329162,
+    "uniform": 47490,
+    "sha256_lf": "fdfc50c588a9af8633cfa93b3e42df38f29c9c69e0c26a657e1da8b0ba22ff60"
+  },
+  "negative": {
+    "rows": 274,
+    "raw": 365722,
+    "uniform": 622,
+    "sha256_lf": "0601f9c53ad4ee39a94834c9d8845ec436f45d85cdc4684dc3af04402da72d77"
+  },
+  "positive": {
+    "rows": 460779,
+    "raw": 954119998,
+    "uniform": 3186569,
+    "sha256_lf": "c2f0ff79c08ba162723d7d3a9f923270ee87ce6b6b5df60415cd5d4511ce0256"
+  },
+  "nine-all": {
+    "raw": 954485720,
+    "uniform": 3187191
+  }
+}
