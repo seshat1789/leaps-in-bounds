@@ -1,0 +1,28 @@
+{
+  "parents": 4381,
+  "classes": [
+    "face",
+    "edge",
+    "vertex"
+  ],
+  "placements": [
+    1907858,
+    3542316,
+    1599410
+  ],
+  "distinct": [
+    1874133,
+    3485154,
+    1580059
+  ],
+  "parentGroupOrders": {
+    "1": 4193,
+    "2": 158,
+    "3": 23,
+    "6": 6,
+    "18": 1
+  },
+  "perParentSha256": "9fe3e18573311e2dd286466534eff8697aa59c22de2a0b363ac970b1cc106528",
+  "totalRows": 7049584,
+  "totalDistinct": 6939346
+}
