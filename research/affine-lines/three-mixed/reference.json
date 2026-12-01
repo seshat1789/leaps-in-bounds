@@ -1,0 +1,28 @@
+{
+  "rational": {
+    "classes": 3485537,
+    "markings": 34852918,
+    "orders": {
+      "1": 3484924,
+      "2": 613
+    },
+    "mass": "6970461/2"
+  },
+  "eligible_sha256": "44ebc71d8a8e874f26329a93d814d7209877d44a12c36c2fccf5a4e6b2b672ff",
+  "passes": [
+    {
+      "verified": 3426863,
+      "witness_sha256": "c5e979dae3eb737ad960001366123d8cc2d34919571c2e3bdd00e5d4a0d3a14d"
+    },
+    {
+      "verified": 58582,
+      "witness_sha256": "e24a21aeb21af70f477caa5ffe64211de92120dab8325670f37f427768e5db02"
+    },
+    {
+      "verified": 92,
+      "witness_sha256": "e29b5d0dc6cc2c2abc90aac9d5f5fb995b559dd08a57997f2b7c26e79c6619da"
+    }
+  ],
+  "nonreal_classes": 4930,
+  "nonreal_markings": 49268
+}

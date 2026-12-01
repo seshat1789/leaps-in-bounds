@@ -1,0 +1,23 @@
+{
+  "negative": {
+    "eligibleGroups": {},
+    "eligible": 0,
+    "eligibleMarks": 0,
+    "eligibleMass": "0",
+    "excluded": 962,
+    "excludedMarks": 9620,
+    "eligibleSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "positive": {
+    "eligibleGroups": {
+      "1": 7990759,
+      "2": 1424
+    },
+    "eligible": 7992183,
+    "eligibleMarks": 79916134,
+    "eligibleMass": "7991471",
+    "excluded": 16180,
+    "excludedMarks": 161708,
+    "eligibleSha256": "08b7f57188249c6a3e7b5d521370f2ec28b04e1ad4a398888a86d9c1255cc023"
+  }
+}

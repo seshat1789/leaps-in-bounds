@@ -1,0 +1,29 @@
+{
+  "abstract": {
+    "positive": {
+      "parents": 27696,
+      "raw": 736338
+    },
+    "negative": {
+      "parents": 4,
+      "raw": 103
+    },
+    "types": 183808,
+    "marks": 1832987,
+    "raw": 736441
+  },
+  "seeds": {
+    "tested": 454,
+    "surviving": 449,
+    "classes": 99,
+    "marks": 973,
+    "unprovedOnly": 0
+  },
+  "files": {
+    "abstract.bin": "ce7dde39973c572e47b556eff94e3a442d2e7bf624f87ffa69302c58fb750e02",
+    "forbidden.bin": "2e74212a601d18f22de9e7019c68312dcd2c4f25f81c660fc95417e6dec59383",
+    "eligible.bin": "6b605305cac175bc7fc40e651b7da6b5b73ee633cad11b6b7a9fe294c41d07fd",
+    "positive-repo.txt": "1c7d9b9ee0b18ffa4e6e95d7e121ed7051f9ce0dc81ea7a027077c6422d9a6de",
+    "negative-repo.txt": "294086e82d9cd81f0ce08f1f2f891b388b90326d5e67fcd609f46b1d67363dc1"
+  }
+}

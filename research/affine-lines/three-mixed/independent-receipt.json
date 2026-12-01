@@ -1,0 +1,16 @@
+{
+  "negative": {
+    "rows": 4,
+    "raw": 378,
+    "classes": 303,
+    "markings": 3030,
+    "lf_sha256": "a38eec511cba7ddc27a2ad1674265d5aa42d84106bdc0c18baaf2e9d955d62c8"
+  },
+  "positive": {
+    "rows": 27696,
+    "raw": 3506708,
+    "classes": 3490164,
+    "markings": 34899156,
+    "lf_sha256": "4ba56bb843fb89e48a1c137b4ac396becc1be049818a49685b549da596af25cc"
+  }
+}

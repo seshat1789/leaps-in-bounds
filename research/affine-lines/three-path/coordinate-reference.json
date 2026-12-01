@@ -1,0 +1,22 @@
+[
+  {
+    "verified": 7933494,
+    "pending": 58689,
+    "witnessSha256": "f3fa254055b120cc21bb7d8e1cb8447ba828fcbabb7ec8523fb55de1a012ff86"
+  },
+  {
+    "verified": 58556,
+    "pending": 133,
+    "witnessSha256": "8d4ef6bb82d7c7f00f1cedda04550d65472f83c3b261b7b5c506c4a0349117c3"
+  },
+  {
+    "verified": 132,
+    "pending": 1,
+    "witnessSha256": "033019eb2f3a62e8cad0cf5c5f4d24a97d72b77b53c4a81e6bb9f09cc6a14c74"
+  },
+  {
+    "verified": 1,
+    "pending": 0,
+    "witnessSha256": "e877fc3d21b78ad1e8bc3c636e0108a21a82bc8f12fd09e43a56093df53579d5"
+  }
+]

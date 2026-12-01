@@ -1,0 +1,32 @@
+{
+  "rational": 183709,
+  "rationalMarkings": 1832014,
+  "nonreal": 99,
+  "nonrealMarkings": 973,
+  "passes": [
+    {
+      "rounds": 3,
+      "exact": 182939,
+      "markings": 1824390,
+      "unresolved": 770,
+      "acceptedKeySha256": "991235279096963104dd394c538a50d6d1a37129f771ac7844ae3059649dc5ee",
+      "coordinateSHA256": "2909d9f42634220e4806b1914e990ffaa18ffe6b4c877ef4c099701e090cdaee"
+    },
+    {
+      "rounds": 80,
+      "exact": 768,
+      "markings": 7604,
+      "unresolved": 2,
+      "acceptedKeySha256": "1d05494f598010cf09dfe8a142665dbbcfdb9e809bcf68084e3b9d952f82dbe9",
+      "coordinateSHA256": "d5255789dc19b93315f05b3b087d2abed4db90da346358c149944da959370cf0"
+    },
+    {
+      "rounds": 1500,
+      "exact": 2,
+      "markings": 20,
+      "unresolved": 0,
+      "acceptedKeySha256": "f046759a2c74630420336995eb43515f4b976cc1338a4aeca5196b2f78bdd8fb",
+      "coordinateSHA256": "fc093aef84b26583f02d176c59dede54543eee2aef9080b0bea3f71f324469d5"
+    }
+  ]
+}
