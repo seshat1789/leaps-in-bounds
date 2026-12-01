@@ -4,7 +4,7 @@ const fs=require('node:fs'),crypto=require('node:crypto'),path=require('node:pat
 const {enumerate,parseParent,sign}=require('./extensions.cjs');
 const {canonical,decode,frameData}=require('./canonical.cjs');
 const {placements,normalize}=require('./placements.cjs');
-const [parentFile, supplementFile,out]=process.argv.slice(2);
+const [parentFile,supplementFile,out,classesPath]=process.argv.slice(2);
 const groups=new Map(),templates=new Map(),supplement=new Map();
 function projective(word,size){
     if(size===9)return ['near-pencil',2];
@@ -43,6 +43,7 @@ for(const line of fs.readFileSync(parentFile,'ascii').trimEnd().split(/\r?\n/)){
     }
 }
 const census={},hash=crypto.createHash('sha256');let extra=0;
+const classes=classesPath?fs.openSync(classesPath,'w'):null;
 for(const key of [...groups.keys()].sort()){
     const item=groups.get(key);
     if(item.source&&supplement.has(key))throw Error('Redundant or conflicting supplement');
@@ -51,7 +52,10 @@ for(const key of [...groups.keys()].sort()){
     if(!item.source)extra++;
     const row=census[item.max]??=(Object.fromEntries(['rational','quadratic','nonreal'].map(k=>[k,[0,0]])));
     row[field][0]++;row[field][1]+=item.markings;
-    hash.update(key+' '+item.max+' '+item.markings+' '+field+'\n');
+    const record=key+' '+item.max+' '+item.markings+' '+field+'\n';
+    hash.update(record);
+    if(classes!==null)fs.writeSync(classes,record);
 }
+if(classes!==null)fs.closeSync(classes);
 if(extra!==supplement.size)throw Error('Supplement does not occur in the census');
 fs.writeFileSync(out,JSON.stringify({parents,jobs,extensions,census,sortedClassesSha256:hash.digest('hex')},null,2)+'\n');

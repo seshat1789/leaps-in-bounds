@@ -1,0 +1,45 @@
+{
+  "degree_parents": 460777,
+  "fine_parents": 460777,
+  "ordinary_cells": 655748013,
+  "hist_rows": 460778,
+  "population": {
+    "native_rows": 460777,
+    "raw_exact_suffixes": 655748013,
+    "group_weight_numerator_144": 94017682770,
+    "matched_blocks": 225
+  },
+  "recommended_lower": 826986303,
+  "with_external_long_flat": 826985038,
+  "with_disjoint_long_buckets": 826986303,
+  "lower": 826866327,
+  "with_deficit": 826866327,
+  "projective_nongp": 82376440,
+  "gross_deficit_gain": 9417,
+  "incidence_canonical": {
+    "by_largest_flat": {
+      "2": 2478712,
+      "3": 678544187,
+      "4": 142049210,
+      "5": 3124246,
+      "6": 35433,
+      "7": 339,
+      "8": 7
+    },
+    "mask_keys": 854337,
+    "incidence_types": 4905,
+    "weight_total": 94017697602,
+    "lower_nongp": 823753422
+  },
+  "fine": {
+    "mask_keys": 854337,
+    "fine_H": 4738,
+    "unique_colors": [
+      5087,
+      33026
+    ],
+    "weighted_144": 94017697602,
+    "raw_fine_nonuniform": 823741937,
+    "coarse_nonuniform": 817123369
+  }
+}

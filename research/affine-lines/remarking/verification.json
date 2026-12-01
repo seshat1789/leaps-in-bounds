@@ -1,0 +1,16 @@
+{
+  "ten_control_parents": 10,
+  "all_four_model_suffixes": 15299,
+  "native_and_independent_geometry_degree_buckets": 197,
+  "oriented_canonical_control": {
+    "markedSignatures": 15299,
+    "projectiveClasses": 13092,
+    "incidenceBuckets": 153,
+    "certifiedMarkings": 36771,
+    "exactMarkingOrbits": 130732
+  },
+  "canonical_full_scan_checked_input_blocks": 225,
+  "native_full_scan_checked_group_numerator_144": 94017682770,
+  "raw_checkpoint_binary_bytes": 59240432,
+  "generator": "OpenAI GPT-6.2 Astra"
+}

@@ -18,6 +18,8 @@ Use Python 3.10+ and Node.js 18+, with assertions enabled. A single command down
 
     python replay.py --cache cache
 
+Add --classes cache/classes.txt to export the complete sorted stream used for the published classification hash. Each line contains its lossless canonical key, maximum flat size, number of marking orbits and field classification.
+
 Alternatively, provide archived files explicitly.
 
     python replay.py --cache cache --positive r_n9r3.zip --negative n_n9r6.zip --matrices realization93_mat.zip

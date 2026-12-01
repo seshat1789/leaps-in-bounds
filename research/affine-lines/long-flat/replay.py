@@ -9,6 +9,7 @@ HERE=Path(__file__).resolve().parent
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--cache',type=Path,required=True)
+    parser.add_argument('--classes',type=Path,help='write the exact sorted and hashed projective class stream')
     for k in ('positive','negative','matrices'):parser.add_argument('--'+k,type=Path)
     args=parser.parse_args()
     cache=args.cache.resolve();cache.mkdir(parents=True,exist_ok=True)
@@ -28,7 +29,9 @@ def main():
             print(json.dumps({k:r[k] for k in ('key','word','field','max')}),file=out)
     print('Enumerating abstract extensions and checking rational placements.',flush=True)
     result=cache/'census.json'
-    subprocess.run(['node','--max-old-space-size=4096',str(HERE/'census.cjs'),str(cache/'parents.txt'),str(cache/'supplement.jsonl'),str(result)],check=True)
+    command=['node','--max-old-space-size=4096',str(HERE/'census.cjs'),str(cache/'parents.txt'),str(cache/'supplement.jsonl'),str(result)]
+    if args.classes:command.append(str(args.classes))
+    subprocess.run(command,check=True)
     got=json.loads(result.read_text())
     assert got==json.loads((HERE/'reference.json').read_text())
     print(json.dumps(got,indent=2))
