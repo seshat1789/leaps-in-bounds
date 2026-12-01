@@ -1,0 +1,865 @@
+{
+  "complete": true,
+  "marked": 205721606,
+  "details": {
+    "00003569ac": {
+      "marked": 722390,
+      "mass": "866695/12",
+      "projective": null,
+      "independent_deletions": [
+        {
+          "deletion": [
+            3,
+            5,
+            6,
+            9,
+            10,
+            12
+          ],
+          "multiplicity": 4,
+          "marked": 288911,
+          "mass": "866695/12"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "multiplicity": 6,
+          "marked": 433479,
+          "mass": "866695/12"
+        }
+      ]
+    },
+    "00012479ac": {
+      "marked": 11425298,
+      "mass": "3427586/3",
+      "projective": 1142540,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            2,
+            4,
+            7,
+            9,
+            10,
+            12
+          ],
+          "multiplicity": 3,
+          "marked": 3427586,
+          "mass": "3427586/3"
+        },
+        {
+          "deletion": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "multiplicity": 3,
+          "marked": 3427586,
+          "mass": "3427586/3"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "marked": 1142540,
+          "mass": "3427586/3"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "multiplicity": 3,
+          "marked": 3427586,
+          "mass": "3427586/3"
+        }
+      ]
+    },
+    "00012569ac": {
+      "marked": 14670820,
+      "mass": "2933909/2",
+      "projective": 1467592,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            2,
+            5,
+            6,
+            9,
+            10,
+            12
+          ],
+          "multiplicity": 3,
+          "marked": 4401501,
+          "mass": "2933909/2"
+        },
+        {
+          "deletion": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "multiplicity": 2,
+          "marked": 2933909,
+          "mass": "2933909/2"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "multiplicity": 4,
+          "marked": 5867818,
+          "mass": "2933909/2"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "multiplicity": 1,
+          "marked": 1467592,
+          "mass": "2933909/2"
+        }
+      ]
+    },
+    "00112468ad": {
+      "marked": 44877630,
+      "mass": "4487744",
+      "projective": 4487839,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            13
+          ],
+          "multiplicity": 2,
+          "marked": 8975488,
+          "mass": "4487744"
+        },
+        {
+          "deletion": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "multiplicity": 2,
+          "marked": 8975488,
+          "mass": "4487744"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            7
+          ],
+          "multiplicity": 1,
+          "marked": 4487839,
+          "mass": "4487744"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            5,
+            6
+          ],
+          "multiplicity": 2,
+          "marked": 8975488,
+          "mass": "4487744"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "multiplicity": 2,
+          "marked": 8975488,
+          "mass": "4487744"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "marked": 4487839,
+          "mass": "4487744"
+        }
+      ]
+    },
+    "00112469ac": {
+      "marked": 38404230,
+      "mass": "3840423",
+      "projective": null,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            4,
+            6,
+            9,
+            10,
+            12
+          ],
+          "multiplicity": 2,
+          "marked": 7680846,
+          "mass": "3840423"
+        },
+        {
+          "deletion": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "multiplicity": 2,
+          "marked": 7680846,
+          "mass": "3840423"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            5,
+            6
+          ],
+          "multiplicity": 2,
+          "marked": 7680846,
+          "mass": "3840423"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "multiplicity": 2,
+          "marked": 7680846,
+          "mass": "3840423"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "multiplicity": 2,
+          "marked": 7680846,
+          "mass": "3840423"
+        }
+      ]
+    },
+    "00123458ac": {
+      "marked": 19139849,
+      "mass": "1913793",
+      "projective": null,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            10,
+            12
+          ],
+          "multiplicity": 2,
+          "marked": 3828220,
+          "mass": "1913793"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            5,
+            6
+          ],
+          "multiplicity": 4,
+          "marked": 7655343,
+          "mass": "1913793"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "multiplicity": 4,
+          "marked": 7656286,
+          "mass": "1913793"
+        }
+      ]
+    },
+    "01112468ac": {
+      "marked": 7434230,
+      "mass": "743422",
+      "projective": 743432,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12
+          ],
+          "multiplicity": 1,
+          "marked": 743432,
+          "mass": "743422"
+        },
+        {
+          "deletion": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "multiplicity": 3,
+          "marked": 2230266,
+          "mass": "743422"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            6
+          ],
+          "multiplicity": 3,
+          "marked": 2230266,
+          "mass": "743422"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "multiplicity": 3,
+          "marked": 2230266,
+          "mass": "743422"
+        }
+      ]
+    },
+    "011224488f": {
+      "marked": 1141874,
+      "mass": "114138",
+      "projective": 114385,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            8,
+            8,
+            15
+          ],
+          "multiplicity": 1,
+          "marked": 114385,
+          "mass": "114138"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            7
+          ],
+          "multiplicity": 8,
+          "marked": 913104,
+          "mass": "114138"
+        },
+        {
+          "deletion": [],
+          "multiplicity": 1,
+          "marked": 114385,
+          "mass": "114138"
+        }
+      ]
+    },
+    "011224489e": {
+      "marked": 19519380,
+      "mass": "1951938",
+      "projective": 1951938,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            8,
+            9,
+            14
+          ],
+          "multiplicity": 1,
+          "marked": 1951938,
+          "mass": "1951938"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            7
+          ],
+          "multiplicity": 2,
+          "marked": 3903876,
+          "mass": "1951938"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            5,
+            6
+          ],
+          "multiplicity": 4,
+          "marked": 7807752,
+          "mass": "1951938"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            6
+          ],
+          "multiplicity": 1,
+          "marked": 1951938,
+          "mass": "1951938"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "multiplicity": 1,
+          "marked": 1951938,
+          "mass": "1951938"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "marked": 1951938,
+          "mass": "1951938"
+        }
+      ]
+    },
+    "01122449ac": {
+      "marked": 5555310,
+      "mass": "1666588/3",
+      "projective": 555546,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            9,
+            10,
+            12
+          ],
+          "multiplicity": 1,
+          "marked": 555546,
+          "mass": "1666588/3"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            5,
+            6
+          ],
+          "multiplicity": 6,
+          "marked": 3333176,
+          "mass": "1666588/3"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "multiplicity": 3,
+          "marked": 1666588,
+          "mass": "1666588/3"
+        }
+      ]
+    },
+    "01122458ac": {
+      "marked": 33384280,
+      "mass": "3338203",
+      "projective": 3339328,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            5,
+            8,
+            10,
+            12
+          ],
+          "multiplicity": 1,
+          "marked": 3339328,
+          "mass": "3338203"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            5,
+            6
+          ],
+          "multiplicity": 4,
+          "marked": 13352812,
+          "mass": "3338203"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            6
+          ],
+          "multiplicity": 2,
+          "marked": 6676406,
+          "mass": "3338203"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "multiplicity": 2,
+          "marked": 6676406,
+          "mass": "3338203"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "multiplicity": 1,
+          "marked": 3339328,
+          "mass": "3338203"
+        }
+      ]
+    },
+    "111224488e": {
+      "marked": 946464,
+      "mass": "94605",
+      "projective": 94736,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            7
+          ],
+          "multiplicity": 3,
+          "marked": 284098,
+          "mass": "94605"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            6
+          ],
+          "multiplicity": 6,
+          "marked": 567630,
+          "mass": "94605"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "marked": 94736,
+          "mass": "94605"
+        }
+      ]
+    },
+    "11122448ac": {
+      "marked": 4846656,
+      "mass": "484651",
+      "projective": 484724,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            4,
+            5,
+            6
+          ],
+          "multiplicity": 3,
+          "marked": 1454026,
+          "mass": "484651"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            6
+          ],
+          "multiplicity": 4,
+          "marked": 1938604,
+          "mass": "484651"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            4,
+            4,
+            4
+          ],
+          "multiplicity": 1,
+          "marked": 484724,
+          "mass": "484651"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "multiplicity": 2,
+          "marked": 969302,
+          "mass": "484651"
+        }
+      ]
+    },
+    "112234488c": {
+      "marked": 1820208,
+      "mass": "727987/4",
+      "projective": null,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            4,
+            4,
+            6
+          ],
+          "multiplicity": 8,
+          "marked": 1455974,
+          "mass": "727987/4"
+        },
+        {
+          "deletion": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "multiplicity": 2,
+          "marked": 364234,
+          "mass": "727987/4"
+        }
+      ]
+    },
+    "four-collinear": {
+      "marked": 1832987,
+      "mass": "366255/2",
+      "projective": null,
+      "independent_deletions": [
+        {
+          "deletion": [
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 4,
+          "marked": 733548,
+          "mass": "366255/2"
+        },
+        {
+          "deletion": [
+            7,
+            11,
+            13,
+            14
+          ],
+          "multiplicity": 6,
+          "marked": 1099439,
+          "mass": "366255/2"
+        }
+      ]
+    }
+  },
+  "parents": {
+    "positive": {
+      "rows": 318110,
+      "sha256_lf": "f1f7ed13ff1ce371449ff1b8367a81a2bc7c4c4090524a4e10eb397463a80da8"
+    },
+    "negative": {
+      "rows": 115,
+      "sha256_lf": "95712f6639db77013eed517408952a6a40cf845beb0a14eceb39669119114851"
+    }
+  }
+}

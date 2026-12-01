@@ -45,3 +45,9 @@ python replay.py --catalogue catalogue-cache --seeds path.jsonl --cache new-outp
 ```
 
 This requires Python 3.10+, Node.js 18+ and a C# compiler with System.Numerics. For Mono, use `--csc mcs --mono`. The output cache holds binary census and witness streams; allow two gigabytes of free space.
+
+To start from the original FMM archives and pinned 242 uniform certificates, use `prepare_inputs.py` with the companion abstract census, three-triple projection, proof-checker, and generic canonicalizer sources. This authenticates the two sign archives, regenerates signed group actions for the relevant parents in catalog order, verifies every uniform certificate and regenerates the signed path obstructions. Then use `inputs/catalogue` and `inputs/seeds/path.jsonl` in the replay command above.
+
+```sh
+python prepare_inputs.py --positive r_n9r3.zip --negative n_n9r6.zip --seed-proofs seed-proofs.jsonl.gz --abstract-package /path/to/abstract-census --three-obstructions /path/to/three_obstructions.py --proof-code /path/to/proof-checker --canonicalizer /path/to/canonical.cjs --out inputs
+```

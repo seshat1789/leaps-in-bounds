@@ -1,0 +1,70 @@
+{
+  "disjoint": {
+    "abstractSHA": "1a03ea7d62f9443d064e856c08d779eb6476bff46b2cc0b3c58dc6e45565fe0d",
+    "seedSHA": "dc2d233451d534488d8ba86c2877d218cbe454988fb89e34aed92027464d0c31",
+    "abstractProjective": 221376,
+    "abstractMarked": 2212624,
+    "forbiddenProjective": 113,
+    "forbiddenMarked": 1122,
+    "rationalProjective": 221263,
+    "rationalMarked": 2211502,
+    "rationalMass": 221122,
+    "passes": [
+      {
+        "exact": 219685,
+        "markings": 2195766,
+        "unresolved": 1578,
+        "acceptedKeySha256": "5652467a0fc4e7bc9114cb5fbe19c797c7d25ae57a2b45e1899504df8f1d505a"
+      },
+      {
+        "exact": 1574,
+        "markings": 15696,
+        "unresolved": 4,
+        "acceptedKeySha256": "dab135d7461a926da8cabba1b8a9edb8fd0e95b35c237dd3a7da7e8247920b27"
+      },
+      {
+        "exact": 4,
+        "markings": 40,
+        "unresolved": 0,
+        "acceptedKeySha256": "1c2c2d281d6967ed38b905f6989b76454f600144b7e45826e7846f5a1b2798dc"
+      }
+    ]
+  },
+  "intersecting": {
+    "abstractSHA": "e5b232d469fafe59dcbf6c9ac132bdd0e93e04d4d053109bf5fae502e2fc574c",
+    "seedSHA": "383a96bb7659eee3fa0260f16aa2bf74099502ab3877d022bba908407c8caa16",
+    "abstractProjective": 895981,
+    "abstractMarked": 8957893,
+    "forbiddenProjective": 774,
+    "forbiddenMarked": 7713,
+    "rationalProjective": 895207,
+    "rationalMarked": 8950180,
+    "rationalMass": 894892,
+    "passes": [
+      {
+        "exact": 867795,
+        "markings": 8676213,
+        "unresolved": 27412,
+        "acceptedKeySha256": "af47d3dbe4177c77b332561a260dbe2e98fb94680eb541d9a143882c89dd10aa"
+      },
+      {
+        "exact": 27195,
+        "markings": 271797,
+        "unresolved": 217,
+        "acceptedKeySha256": "d55f28e300959b2523d1d53087f4c4dddff14021fc3e654ede3546bd36c6101f"
+      },
+      {
+        "exact": 214,
+        "markings": 2140,
+        "unresolved": 3,
+        "acceptedKeySha256": "27f351442db6fe1cefe4e9a838ab28a4a5ec5a243fd17dbd6256762761853015"
+      },
+      {
+        "exact": 3,
+        "markings": 30,
+        "unresolved": 0,
+        "acceptedKeySha256": "432ed54f9af93b1a936426a329c7f47d0fe872122073e9630b9e92104033ddce"
+      }
+    ]
+  }
+}

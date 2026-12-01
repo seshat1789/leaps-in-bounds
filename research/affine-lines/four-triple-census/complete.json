@@ -1,0 +1,512 @@
+{
+  "00003569ac": {
+    "abstract": {
+      "classes": 72307,
+      "marks": 722390,
+      "groups": {
+        "1": 72154,
+        "2": 124,
+        "3": 18,
+        "4": 10,
+        "12": 1
+      },
+      "mass": "866695/12"
+    },
+    "nonreal": {
+      "classes": 215,
+      "marks": 2071,
+      "groups": {
+        "1": 202,
+        "2": 2,
+        "3": 7,
+        "4": 3,
+        "12": 1
+      },
+      "mass": "1237/6"
+    },
+    "eligible": {
+      "classes": 72092,
+      "marks": 720319,
+      "mass": "864221/12"
+    },
+    "raw": 434972,
+    "selectedOrbit": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rootedRawGroups": {
+      "1": 431723,
+      "2": 3249
+    },
+    "streamSha256": "a0a141b8c6bc62b92408690caa6b67b6b7e4d63b0d856e20a77a2523198a06f2"
+  },
+  "00012479ac": {
+    "abstract": {
+      "classes": 1142540,
+      "marks": 11425298,
+      "groups": {
+        "1": 1142523,
+        "3": 17
+      },
+      "mass": "3427586/3"
+    },
+    "nonreal": {
+      "classes": 3641,
+      "marks": 36398,
+      "groups": {
+        "1": 3639,
+        "3": 2
+      },
+      "mass": "10919/3"
+    },
+    "eligible": {
+      "classes": 1138899,
+      "marks": 11388900,
+      "mass": "1138889"
+    },
+    "raw": 1147723,
+    "selectedOrbit": [
+      6
+    ],
+    "rootedRawGroups": {
+      "1": 1137562,
+      "6": 102,
+      "2": 9580,
+      "3": 479
+    },
+    "streamSha256": "cd1f6e928f7a9949d0dc58132acef77a279f92f99088713df94eea745394e3cb"
+  },
+  "00012569ac": {
+    "abstract": {
+      "classes": 1467592,
+      "marks": 14670820,
+      "groups": {
+        "1": 1466317,
+        "2": 1275
+      },
+      "mass": "2933909/2"
+    },
+    "nonreal": {
+      "classes": 6060,
+      "marks": 60588,
+      "groups": {
+        "1": 6057,
+        "2": 3
+      },
+      "mass": "12117/2"
+    },
+    "eligible": {
+      "classes": 1461532,
+      "marks": 14610232,
+      "mass": "1460896"
+    },
+    "raw": 1476394,
+    "selectedOrbit": [
+      9
+    ],
+    "rootedRawGroups": {
+      "1": 1457515,
+      "2": 18879
+    },
+    "streamSha256": "b8b375d3519ca1a8ddf9c06b25a45bb604a7fbd903d2bd122a9b85dfef0a58f8"
+  },
+  "00112468ad": {
+    "abstract": {
+      "classes": 4487839,
+      "marks": 44877630,
+      "groups": {
+        "1": 4487649,
+        "2": 190
+      },
+      "mass": "4487744"
+    },
+    "nonreal": {
+      "classes": 18447,
+      "marks": 184454,
+      "groups": {
+        "1": 18443,
+        "2": 4
+      },
+      "mass": "18445"
+    },
+    "eligible": {
+      "classes": 4469392,
+      "marks": 44693176,
+      "mass": "4469299"
+    },
+    "raw": 4508016,
+    "selectedOrbit": [
+      9
+    ],
+    "rootedRawGroups": {
+      "1": 4468197,
+      "6": 294,
+      "2": 37938,
+      "3": 1587
+    },
+    "streamSha256": "5055648eb6561071a7cf17193524aeb37f10f51390921fa293faa2f13c3a91dd"
+  },
+  "00112469ac": {
+    "abstract": {
+      "classes": 3840423,
+      "marks": 38404230,
+      "groups": {
+        "1": 3840423
+      },
+      "mass": "3840423"
+    },
+    "nonreal": {
+      "classes": 9056,
+      "marks": 90560,
+      "groups": {
+        "1": 9056
+      },
+      "mass": "9056"
+    },
+    "eligible": {
+      "classes": 3831367,
+      "marks": 38313670,
+      "mass": "3831367"
+    },
+    "raw": 3852427,
+    "selectedOrbit": [
+      6
+    ],
+    "rootedRawGroups": {
+      "1": 3828419,
+      "2": 24008
+    },
+    "streamSha256": "5596c28d26da8b2d956391e4c67f3bbc955eb9483347c236e043e70cf919c1df"
+  },
+  "00123458ac": {
+    "abstract": {
+      "classes": 1914947,
+      "marks": 19139849,
+      "groups": {
+        "1": 1912654,
+        "2": 2263,
+        "4": 30
+      },
+      "mass": "1913793"
+    },
+    "nonreal": {
+      "classes": 6841,
+      "marks": 68321,
+      "groups": {
+        "1": 6820,
+        "2": 19,
+        "4": 2
+      },
+      "mass": "6830"
+    },
+    "eligible": {
+      "classes": 1908106,
+      "marks": 19071528,
+      "mass": "1906963"
+    },
+    "raw": 7678357,
+    "selectedOrbit": [
+      4,
+      6,
+      8,
+      9
+    ],
+    "rootedRawGroups": {
+      "1": 7631987,
+      "2": 46370
+    },
+    "streamSha256": "fad90df36371cd9786973e54f5c45c81b2134a55c88f3854b718079c0b5823be"
+  },
+  "01112468ac": {
+    "abstract": {
+      "classes": 743432,
+      "marks": 7434230,
+      "groups": {
+        "1": 743417,
+        "3": 15
+      },
+      "mass": "743422"
+    },
+    "nonreal": {
+      "classes": 1271,
+      "marks": 12698,
+      "groups": {
+        "1": 1269,
+        "3": 2
+      },
+      "mass": "3809/3"
+    },
+    "eligible": {
+      "classes": 742161,
+      "marks": 7421532,
+      "mass": "2226457/3"
+    },
+    "raw": 2243141,
+    "selectedOrbit": [
+      6,
+      8,
+      9
+    ],
+    "rootedRawGroups": {
+      "1": 2217391,
+      "2": 25750
+    },
+    "streamSha256": "c8ccb75ae7eb51761be987edbad3f3b81208d0b924666c1ba65314d5dd20ac32"
+  },
+  "011224488f": {
+    "abstract": {
+      "classes": 114385,
+      "marks": 1141874,
+      "groups": {
+        "1": 113891,
+        "2": 494
+      },
+      "mass": "114138"
+    },
+    "nonreal": {
+      "classes": 571,
+      "marks": 5706,
+      "groups": {
+        "1": 570,
+        "2": 1
+      },
+      "mass": "1141/2"
+    },
+    "eligible": {
+      "classes": 113814,
+      "marks": 1136168,
+      "mass": "227135/2"
+    },
+    "raw": 117406,
+    "selectedOrbit": [
+      9
+    ],
+    "rootedRawGroups": {
+      "3": 690,
+      "1": 111326,
+      "2": 5066,
+      "6": 279,
+      "18": 45
+    },
+    "streamSha256": "77a32dca80fa5045e076bf685dfbfe5310dc56caa136c2bb518978edfb67faef"
+  },
+  "011224489e": {
+    "abstract": {
+      "classes": 1951938,
+      "marks": 19519380,
+      "groups": {
+        "1": 1951938
+      },
+      "mass": "1951938"
+    },
+    "nonreal": {
+      "classes": 5015,
+      "marks": 50150,
+      "groups": {
+        "1": 5015
+      },
+      "mass": "5015"
+    },
+    "eligible": {
+      "classes": 1946923,
+      "marks": 19469230,
+      "mass": "1946923"
+    },
+    "raw": 1961221,
+    "selectedOrbit": [
+      9
+    ],
+    "rootedRawGroups": {
+      "1": 1942967,
+      "6": 144,
+      "2": 17462,
+      "3": 648
+    },
+    "streamSha256": "f89b80bbb79835598e695b39ec17129372c68c36adee3e5df04b510cf4ca0d02"
+  },
+  "01122449ac": {
+    "abstract": {
+      "classes": 555546,
+      "marks": 5555310,
+      "groups": {
+        "1": 555521,
+        "3": 25
+      },
+      "mass": "1666588/3"
+    },
+    "nonreal": {
+      "classes": 2984,
+      "marks": 29798,
+      "groups": {
+        "1": 2977,
+        "3": 7
+      },
+      "mass": "8938/3"
+    },
+    "eligible": {
+      "classes": 552562,
+      "marks": 5525512,
+      "mass": "552550"
+    },
+    "raw": 1677755,
+    "selectedOrbit": [
+      7,
+      8,
+      9
+    ],
+    "rootedRawGroups": {
+      "1": 1655421,
+      "2": 22334
+    },
+    "streamSha256": "0c9e3d0cd938eebdb62848c71c3eaee70503918af78dde658fc2fc3b5027498f"
+  },
+  "01122458ac": {
+    "abstract": {
+      "classes": 3339328,
+      "marks": 33384280,
+      "groups": {
+        "1": 3337078,
+        "2": 2250
+      },
+      "mass": "3338203"
+    },
+    "nonreal": {
+      "classes": 7485,
+      "marks": 74770,
+      "groups": {
+        "1": 7465,
+        "2": 20
+      },
+      "mass": "7475"
+    },
+    "eligible": {
+      "classes": 3331843,
+      "marks": 33309510,
+      "mass": "3330728"
+    },
+    "raw": 3357849,
+    "selectedOrbit": [
+      9
+    ],
+    "rootedRawGroups": {
+      "1": 3318557,
+      "2": 39292
+    },
+    "streamSha256": "fd4bb6462c74b25efef19e45b58d30c59d66841ae58238809322a5ba6315ee5a"
+  },
+  "111224488e": {
+    "abstract": {
+      "classes": 94736,
+      "marks": 946464,
+      "groups": {
+        "1": 94479,
+        "2": 245,
+        "3": 9,
+        "6": 3
+      },
+      "mass": "94605"
+    },
+    "nonreal": {
+      "classes": 312,
+      "marks": 3054,
+      "groups": {
+        "1": 299,
+        "2": 7,
+        "3": 4,
+        "6": 2
+      },
+      "mass": "1825/6"
+    },
+    "eligible": {
+      "classes": 94424,
+      "marks": 943410,
+      "mass": "565805/6"
+    },
+    "raw": 95158,
+    "selectedOrbit": [
+      9
+    ],
+    "rootedRawGroups": {
+      "1": 94081,
+      "6": 15,
+      "2": 1005,
+      "3": 57
+    },
+    "streamSha256": "7cbf601fe3127fcd30c0104fed9c32dbf7b019ea0ff8acf3feadaca0a673b1df"
+  },
+  "11122448ac": {
+    "abstract": {
+      "classes": 484724,
+      "marks": 4846656,
+      "groups": {
+        "1": 484578,
+        "2": 146
+      },
+      "mass": "484651"
+    },
+    "nonreal": {
+      "classes": 1253,
+      "marks": 12526,
+      "groups": {
+        "1": 1252,
+        "2": 1
+      },
+      "mass": "2505/2"
+    },
+    "eligible": {
+      "classes": 483471,
+      "marks": 4834130,
+      "mass": "966797/2"
+    },
+    "raw": 975112,
+    "selectedOrbit": [
+      8,
+      9
+    ],
+    "rootedRawGroups": {
+      "1": 963492,
+      "2": 11620
+    },
+    "streamSha256": "a3c36e3efc883840b1e580b7fab8ede30dcda757e4285fdffce59d7ba0a7e4a6"
+  },
+  "112234488c": {
+    "abstract": {
+      "classes": 182291,
+      "marks": 1820208,
+      "groups": {
+        "1": 181713,
+        "2": 557,
+        "4": 21
+      },
+      "mass": "727987/4"
+    },
+    "nonreal": {
+      "classes": 171,
+      "marks": 1706,
+      "groups": {
+        "1": 170,
+        "2": 1
+      },
+      "mass": "341/2"
+    },
+    "eligible": {
+      "classes": 182120,
+      "marks": 1818502,
+      "mass": "727305/4"
+    },
+    "raw": 365529,
+    "selectedOrbit": [
+      4,
+      9
+    ],
+    "rootedRawGroups": {
+      "1": 362458,
+      "2": 3071
+    },
+    "streamSha256": "b20e81d8e3043f159b42bcf8cba2047601b75f6abc4b3501a710910a5b75a760"
+  }
+}

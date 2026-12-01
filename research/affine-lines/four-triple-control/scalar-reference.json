@@ -1,0 +1,24 @@
+{
+  "positive": {
+    "rows": 318110,
+    "totals": [
+      3113450,
+      24389410,
+      83373852,
+      163530841,
+      205667760
+    ],
+    "sha256_lf": "f668dfd95485efaaa2f8e6f43266fe2ac89ac1d71604f9fcdde4c2fc8ad63844"
+  },
+  "negative": {
+    "rows": 115,
+    "totals": [
+      210,
+      2168,
+      10230,
+      28815,
+      53846
+    ],
+    "sha256_lf": "c9d09e8fd7b4c4a1e4d5a15cb3ab8cf14f21ec6fd3f79a680e7d3706e944e7b4"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "00003569ac": {
+    "occurrences": 587,
+    "surviving": 587,
+    "classes": 215,
+    "marks": 2071,
+    "direct_classes": 215
+  },
+  "00012479ac": {
+    "occurrences": 10299,
+    "surviving": 10299,
+    "classes": 3641,
+    "marks": 36398,
+    "direct_classes": 3641
+  },
+  "00012569ac": {
+    "occurrences": 13048,
+    "surviving": 13048,
+    "classes": 6060,
+    "marks": 60588,
+    "direct_classes": 6060
+  },
+  "00112468ad": {
+    "occurrences": 40582,
+    "surviving": 40582,
+    "classes": 18447,
+    "marks": 184454,
+    "direct_classes": 18447
+  },
+  "00112469ac": {
+    "occurrences": 25051,
+    "surviving": 25051,
+    "classes": 9056,
+    "marks": 90560,
+    "direct_classes": 9056
+  },
+  "00123458ac": {
+    "occurrences": 14253,
+    "surviving": 14253,
+    "classes": 6841,
+    "marks": 68321,
+    "direct_classes": 6841
+  },
+  "01112468ac": {
+    "occurrences": 3897,
+    "surviving": 3897,
+    "classes": 1271,
+    "marks": 12698,
+    "direct_classes": 1271
+  },
+  "011224488f": {
+    "occurrences": 1386,
+    "surviving": 1386,
+    "classes": 571,
+    "marks": 5706,
+    "direct_classes": 571
+  },
+  "011224489e": {
+    "occurrences": 13446,
+    "surviving": 13446,
+    "classes": 5015,
+    "marks": 50150,
+    "direct_classes": 5015
+  },
+  "01122449ac": {
+    "occurrences": 4794,
+    "surviving": 4794,
+    "classes": 2984,
+    "marks": 29798,
+    "direct_classes": 2984
+  },
+  "01122458ac": {
+    "occurrences": 19811,
+    "surviving": 19811,
+    "classes": 7485,
+    "marks": 74770,
+    "direct_classes": 7485
+  },
+  "111224488e": {
+    "occurrences": 645,
+    "surviving": 645,
+    "classes": 312,
+    "marks": 3054,
+    "direct_classes": 312
+  },
+  "11122448ac": {
+    "occurrences": 2943,
+    "surviving": 2943,
+    "classes": 1253,
+    "marks": 12526,
+    "direct_classes": 1253
+  },
+  "112234488c": {
+    "occurrences": 582,
+    "surviving": 582,
+    "classes": 171,
+    "marks": 1706,
+    "direct_classes": 171
+  }
+}
