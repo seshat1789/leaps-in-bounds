@@ -1,0 +1,23 @@
+{
+  "abstract": {
+    "positive": {
+      "parents": 540,
+      "raw": 247781,
+      "types": 224850,
+      "marked": 2246549,
+      "excluded": 158,
+      "excludedMarks": 1564,
+      "perParentRawSha256": "5f1c09bc218d64d2b6fdf5e9b3f05577f04a92f1ce97951dbb469eb21f6b4960"
+    },
+    "negative": {
+      "parents": 3,
+      "raw": 1246,
+      "types": 422,
+      "marked": 4160,
+      "excluded": 422,
+      "excludedMarks": 4160,
+      "perParentRawSha256": "772c8d2cdcaa9e80bae9bf94a49bb17655ce824e9aefaf1c13bfe1c1a6b3a353"
+    }
+  },
+  "eligibleSHA256": "7dc64493f0ec5f00871eefe99160a77a4d81e2f03ce62bbfd00cb1e199763c41"
+}
