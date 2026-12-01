@@ -23,7 +23,7 @@ The independent higher-line arithmetic uses an explicit subset enumeration and a
     python check_isolates.py
     python eight_three.py
 
-The source-receipt comparison accepts the complete census, geometry coverage, and the three smaller family receipts as downloaded files. The SHA-256 checks use their original bytes.
+The source-receipt comparison accepts the complete census, geometry coverage, and the three smaller family receipts as downloaded files. It checks each file's raw SHA-256 against the historical receipt and its LF publication copy. Only CRLF-to-LF conversion distinguishes those copies. The geometry receipt's embedded catalogue digest always refers to the historical bytes.
 
     python check_sources.py --catalogue /path/to/census/complete.json --geometry /path/to/geometry/coverage.json --four-three /path/to/four-three/reference.json --double-four /path/to/double-four/reference.json --four-collinear /path/to/four-collinear/mass-reference.json
 

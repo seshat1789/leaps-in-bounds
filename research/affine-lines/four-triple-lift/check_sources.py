@@ -13,10 +13,11 @@ def main():
     args = parser.parse_args()
     here = Path(__file__).parent
     hashes = json.loads((here / 'source-hashes.json').read_text())
+    lf_hashes = json.loads((here / 'source-hashes-lf.json').read_text())
 
     def read(path, label):
         data = path.read_bytes()
-        if hashlib.sha256(data).hexdigest() != hashes[label]:
+        if hashlib.sha256(data).hexdigest() not in (hashes[label], lf_hashes[label]):
             raise ValueError(f'Unexpected source digest for {label}')
         return json.loads(data)
 

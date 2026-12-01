@@ -1,5 +1,21 @@
 # Reproducing the affine-line arrangement counts
 
+## Results and verification
+
+| Question | Result | Reproduction package |
+|---|---|---|
+| How many types of eight real affine lines are there? | 4,132,609, including exactly 4,132,604 realizable with integer coefficients | [Eight-line chart generator](#eight-line-archives-and-replay) |
+| How many abstract order types are there on ten planar points, allowing collinear triples? | 3,941,113,122 | [Enumeration, proof and independent signed audit](ten-point-order-types) |
+| How many of those ten-point types admit real coordinates? | Between 3,721,255,167 and 3,924,160,291 | [Main realizability calculation](real-order-types) · [Field-specific refinement](dense-fields) |
+| How many types of nine real affine lines are there? | Between 895,468,748 and 946,108,464 | [Lower bounds and extension to twelve lines](four-triple-lift) · [Upper bound](ten-point-specializations) · [Field-specific refinement](dense-fields) |
+| Which ten-point types with many incidences can be drawn over the rationals? | For total incidence weight at least 12, 52 of 123 projective types are rational, 42 require irrational coordinates, and 29 are nonrealizable | [Complete field classification and cubic example](dense-fields) |
+
+Point order types here have distinct, spanning points and identify relabelings and reflections. A marked projective line specifies a horizon in the affine line count. A projective chamber specifies an acyclic point order type. The original classification of projective types on nine points is due to Fukuda, Miyata and Moriyama. The nine-point order-type replay reproduces their published 15,287,993 realizable types. [Published classification](https://arxiv.org/abs/1204.0645) · [Nine-point control](nine-point-order-types)
+
+The upstream notes submission keeps the mathematical summary in one file. Separate submissions provide generators for the project's certificate checker. The note, source code, and checks describe the evidence for each result. Independent mathematical review of the ten-point results is welcome. [Notes PR](https://github.com/daniel-munro/leaps-in-bounds/pull/168) · [Eight-line generator](https://github.com/daniel-munro/leaps-in-bounds/pull/184) · [Nine-line generator](https://github.com/daniel-munro/leaps-in-bounds/pull/186)
+
+## Eight-line archives and replay
+
 The scripts here accompany the [eight-line classification and bounds for nine to twelve real lines](https://github.com/daniel-munro/leaps-in-bounds/pull/168). The inputs are the original archives of Fukuda, Miyata and Moriyama. Keep the downloaded ZIP files intact. The scripts verify their SHA-256 checksums. [Classification paper](https://arxiv.org/abs/1204.0645)
 
 - Download the [nonrealizable duals](https://web.archive.org/web/20110722081730id_/http://www-imai.is.s.u-tokyo.ac.jp/~hmiyata/oriented_matroids/n_n9r6.zip), [realizable sign catalog](https://web.archive.org/web/20110722081745id_/http://www-imai.is.s.u-tokyo.ac.jp/~hmiyata/oriented_matroids/r_n9r3.zip) and [realization matrices](https://web.archive.org/web/20110722082205id_/http://www-imai.is.s.u-tokyo.ac.jp/~hmiyata/oriented_matroids/realization93_mat.zip).

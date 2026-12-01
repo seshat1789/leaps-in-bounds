@@ -1,0 +1,9 @@
+{
+  "inputs/shape-hex.txt": "432e4ea5d8c15eaca4d5b4647a98a5010dc902f17caa5099cf8fc21cc159545b",
+  "inputs/classes.jsonl": "65ead080e560527e8c231ccd886605dc6110d060ed81599cdeb5aa3397b71588",
+  "all-real.jsonl": "3aa0d841789834572da1f4bf75375402d08a4f498c9dbae2c4728a25b1e1260e",
+  "nonreal.jsonl": "bd23c4ebde4ab159658593b90cf79bbcf9b55d9fb43c01201134cfe55724d1ea",
+  "summary.json": "9fe239d5a0cbdbdbe34105b0615daed1543c88c9450cf0d6eace2b0f8fae89ae",
+  "special-result.json": "12b4063640b293a754c70db281370b20164e42e394cfb8b91aae2723839217f6",
+  "results.jsonl": "adad21e6c545ca60989028ed08c1824eb0a98db88052b2725cba0df6776df4aa"
+}

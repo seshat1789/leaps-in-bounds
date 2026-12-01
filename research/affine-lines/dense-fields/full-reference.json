@@ -1,0 +1,41 @@
+{
+  "columns": [
+    "projective",
+    "horizon_orbits",
+    "point_order_types"
+  ],
+  "long": {
+    "rational": [
+      2,
+      16,
+      46
+    ],
+    "irrational": [
+      1,
+      2,
+      3
+    ],
+    "nonreal": [
+      2,
+      20,
+      62
+    ]
+  },
+  "all": {
+    "rational": [
+      52,
+      410,
+      1203
+    ],
+    "irrational": [
+      42,
+      370,
+      1195
+    ],
+    "nonreal": [
+      29,
+      272,
+      867
+    ]
+  }
+}

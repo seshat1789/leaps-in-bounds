@@ -1,0 +1,20 @@
+{
+  "abstract": {
+    "classes": 118,
+    "markings": 1014,
+    "chamberOrbits": 3154,
+    "sha256": "4f76d9a8525ae3190039332408749ad7475f3d93068e5de6b58da4b2cfaec3e1"
+  },
+  "real": {
+    "classes": 91,
+    "markings": 762,
+    "chamberOrbits": 2349,
+    "sha256": "ece3346776660d129928d74aa16c73a085a9375dd58a714591ece41c49e53e10"
+  },
+  "nonreal": {
+    "classes": 27,
+    "markings": 252,
+    "chamberOrbits": 805,
+    "sha256": "0c4f36e7bc53268350dd89970ff46280b143692574dcf5fe235aa7e4d465b8d6"
+  }
+}
