@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "rows": 2437321,
+  "verified": 2437321,
+  "unresolved": 0,
+  "marking_orbits": 24367151,
+  "fast": 2380104,
+  "medium": 57008,
+  "deep": 209,
+  "rejected_floating_candidates": 35,
+  "canonical_records_sha256": "6273c3c23470b52e902226959d01d8a670cebbb2895774a0f8b9be3974e0a1a6",
+  "coordinates_sha256": "593ce609fdaf9832c6c7da6827279e3d01e7e3be4b560fa7b37361bc7d00344b",
+  "seconds": 152.288,
+  "nativeCPUSeconds": 134.719,
+  "nativeWallSeconds": 156.41,
+  "packedCoordinateBytes": 93699740,
+  "blocks": 298,
+  "independentProgram": "verify_binary.py, unbounded Python integers",
+  "independentFirstPass": {
+    "input_sha256": "6273c3c23470b52e902226959d01d8a670cebbb2895774a0f8b9be3974e0a1a6",
+    "base_verified": 2437319,
+    "base_coords_sha256": "197378e35979aead277c2e8a27aacebca0fe607fa0057c5f8efae5d876fad69d",
+    "patch_verified": 2,
+    "patch_coords_sha256": "649fe3ff03c8ce012bc3b3ea9b7d79d20ca5d4cae2db788a9bf688078aca0013",
+    "total_verified_projective": 2437321,
+    "total_verified_affine": 24367151
+  },
+  "groupOrders": {
+    "classes": 2437321,
+    "symmetric": 1499,
+    "order_histogram": {
+      "1": 2435822,
+      "2": 1468,
+      "3": 30,
+      "6": 1
+    },
+    "mass_numerator": 29238794,
+    "mass_denominator": 12
+  }
+}
