@@ -1,0 +1,25 @@
+import argparse,hashlib,itertools,json,lzma
+from pathlib import Path
+HERE=Path(__file__).parent.resolve()
+parser=argparse.ArgumentParser(description='Check certificate labels against the original Matsumoto catalogue files.')
+parser.add_argument('catalogue_xz',type=Path)
+parser.add_argument('unorientable_txt',type=Path)
+a=parser.parse_args()
+raw=a.catalogue_xz.read_bytes()
+if hashlib.sha256(raw).hexdigest()!='5df958572dbbabca83a2b8bc99d1df9e41576194e60ca160796d19240ce77c49':raise ValueError('Full catalogue digest mismatch')
+rows=lzma.decompress(raw).decode('ascii').splitlines()
+b=a.unorientable_txt.read_bytes().replace(b'\r\n',b'\n')
+if hashlib.sha256(b).hexdigest()!='2bb7349d3459e80e3fa79e10c2452e950576c1d6e005793d5b686134fea28be4':raise ValueError('Unorientable list digest mismatch')
+unorient=set(b.decode('ascii').splitlines())
+order=list(itertools.combinations(range(10),3))
+colex=sorted(order,key=lambda t:t[::-1])
+signed={r['shape'] for f in ('complex.json','noncomplex.json') for r in json.loads((HERE/f).read_bytes())}
+maps=json.loads((HERE/'catalogue-map.json').read_bytes())
+if len(maps)!=len(signed) or {s for s,i,p in maps}!=signed:raise ValueError('Certificate set differs from map')
+for shape,index,perm in maps:
+    if sorted(perm)!=list(range(10)):raise ValueError('Not a relabeling')
+    word=rows[index];unorient.remove(word)
+    mask=sum(1<<j for j,t in enumerate(order) if word[colex.index(tuple(sorted(perm[v] for v in t)))]=='0')
+    if mask!=int(shape,16):raise ValueError('Incidence mask differs after relabeling')
+if unorient:raise ValueError('Unmatched unorientable rows')
+print('Verified all 201 incidence patterns against both pinned original catalogues.')

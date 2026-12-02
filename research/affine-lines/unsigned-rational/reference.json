@@ -1,0 +1,10 @@
+{
+  "catalogue_sha256": "5df958572dbbabca83a2b8bc99d1df9e41576194e60ca160796d19240ce77c49",
+  "matrices_sha256": "77af047ef6ff4689654a699c996a8a101115e9524d9c0514f5336cc92f1d2a6f",
+  "matrices_bytes": 109456,
+  "positive_simple_classes": 4897,
+  "determinants": 587640,
+  "zero_determinants": 54712,
+  "maximum_absolute_entry": 225369,
+  "indices_sha256": "0a3babd05c5c8fbb19bf51a031121d6912cb157704cb56fc9ed6381a218ab11d"
+}

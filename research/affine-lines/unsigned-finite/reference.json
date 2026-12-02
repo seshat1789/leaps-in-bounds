@@ -1,0 +1,11 @@
+{
+  "characteristic_sets": {
+    "2": 64,
+    "3": 8,
+    "5": 3,
+    "empty": 155
+  },
+  "matroids": 230,
+  "positive_determinants": 9000,
+  "proofs_sha256": "d46cbbf429ac3c30d2434b0111c158ce9ad41a4abf8f22be310a634239bc2b3b"
+}
