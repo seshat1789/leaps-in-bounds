@@ -1,0 +1,12 @@
+# Incidence lifts with complete lower-weight field classifications
+
+The lower bounds for 9, 10, 11 and 12 real affine lines are 898,137,962, 237,349,271,777, 88,117,337,997,666 and 40,431,386,395,613,065. For ten-point affine order types the lower bound is 3,731,211,126. The [symmetry proof](../symmetry-upper) supplies the upper endpoints at 10–12 lines. The exact field difference at 9 lines and for ten points follows from the [field classification](../minimum-coordinate-degree).
+
+Run the [weight-nine](../weight-nine-fields) and [weight-eight](../weight-eight-fields) field witness checks separately. Use the full abstract signed class list, its list of historical excluded keys, and the final rational/nonreal reference from each field check. Lower-weight rational density makes the rational and real sectors identical. The bounds below require complete field certificates.
+
+    python summarize.py CACHE/weight9/classes.jsonl CACHE/weight9/historic-keys.txt RESEARCH/weight-nine-fields/reference.json RESEARCH/stratified-lift RESEARCH/ten-point-order-types/pencil.cjs weight9-summary.json 9
+    python replay.py paths9.example.json CACHE/lift-w9 --independent
+
+For weight eight, repeat summarize.py with the corresponding inputs, weight8-summary.json and the final argument 8. Then run replay.py with paths8.example.json and a fresh output directory. Set the example paths to the actual research and cache directories, as in the original field lift instructions. Keep each compact summary next to the paths configuration.
+
+The summarizer verifies the sorted signed-key commitments and each complete field subtotal before computing the reciprocal stabilizer mass, chamber-orbit sum and marked-vertex degree counts by incidence shape. Marking degrees of asymmetric types follow directly from the signed word. For symmetric types the signed automorphism computation recovers the marking representatives. Histories that share a shape use its exact total mass. Markings on long flats are already covered by the earlier exact census, so the coloring stage uses the new individual degrees only for short flats. Ten-point order types use complete chamber sums, replacing the whole former weight-level contribution. The original weights ten and eleven and the dense field classifications remain inputs. The exact same weight-nine receipt results from supplying the raw classified rows to the original replay or supplying their compact summary to this replay.

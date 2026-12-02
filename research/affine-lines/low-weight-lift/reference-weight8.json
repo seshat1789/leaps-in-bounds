@@ -1,0 +1,48 @@
+{
+  "real": {
+    "lines": [
+      898137962,
+      237349271777,
+      88117337997666,
+      40431386395613065
+    ],
+    "ten_point_order_types": 3731211126,
+    "degree_colour_gain": 564,
+    "table_sha256": "c1c685c8b40f74c8a6dc700a44f09a47fbd4cb575fc46f7561b3ed9a93024791",
+    "shape_rows": 4941
+  },
+  "rational": {
+    "lines": [
+      898136084,
+      237348774092,
+      88117212235357,
+      40431347899024133
+    ],
+    "ten_point_order_types": 3731204777,
+    "degree_colour_gain": 564,
+    "table_sha256": "3bdf0c7adc13b14bb6a17fd1eafb8bdaae10b91ae98ee53c52396a2d5cb400ab",
+    "shape_rows": 4941
+  },
+  "irrational_transfer": {
+    "irrational_marked_lower": [
+      497685,
+      125762309,
+      38496588932
+    ],
+    "real_upper": [
+      5569944164228,
+      133705301310658358,
+      31769541334212708643623
+    ],
+    "rational_upper": [
+      5569943666543,
+      133705301184896049,
+      31769541334174212054691
+    ],
+    "ten_projective": 198,
+    "nine_markings": 1878,
+    "ten_point_order_types": 6349,
+    "nine_rational_upper": 946106586,
+    "ten_point_rational_upper": 3924153942
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "classes": 1798410,
+  "marks": 17972319,
+  "chamberOrbits": 67173844,
+  "groupOrders": {
+    "1": 1795245,
+    "2": 3115,
+    "4": 46,
+    "8": 2,
+    "5": 2
+  },
+  "mass": "35936293/20",
+  "deletions": {
+    "positive": {
+      "parents": 226826,
+      "suffixes": 18094896,
+      "mass": "35882185/2"
+    },
+    "negative": {
+      "parents": 197,
+      "suffixes": 29450,
+      "mass": "27054"
+    }
+  },
+  "historic": {
+    "classes": 35776,
+    "marks": 357396,
+    "chamberOrbits": 1346454
+  },
+  "shapes": 994,
+  "catalogueSHA256": "2fef15d5239d465598e5eab3d75c23d848c76b372f4d85ccde3909785a21900c"
+}

@@ -1,0 +1,66 @@
+{
+  "parts": [
+    {
+      "file": "coordinates-0.txt.gz",
+      "records": 220849,
+      "bytes": 6804573,
+      "sha256": "e667eca182b2bb5bc474edb9a2ea02101ad90393a26eacd5ed7c49641f70e3c7"
+    },
+    {
+      "file": "coordinates-1.txt.gz",
+      "records": 220543,
+      "bytes": 6784647,
+      "sha256": "32c906965c595bb63b898145007f2edf7c897db4100e91446322a094114a859e"
+    },
+    {
+      "file": "coordinates-2.txt.gz",
+      "records": 219592,
+      "bytes": 6762216,
+      "sha256": "43d9b26b96c03016c1c00e7bc214a300709894a3a19f57a4a7810a1f8ab51638"
+    },
+    {
+      "file": "coordinates-3.txt.gz",
+      "records": 220380,
+      "bytes": 6787364,
+      "sha256": "e8fce806382d22f438dada62b516f59e9f9a22b2cc97e4c9b17598618bad912c"
+    },
+    {
+      "file": "coordinates-4.txt.gz",
+      "records": 220698,
+      "bytes": 6801385,
+      "sha256": "39c86ea3baacdff128af532b7c0f3432d7aa021d27e6e3a51138f641aacbd5e3"
+    },
+    {
+      "file": "coordinates-5.txt.gz",
+      "records": 220142,
+      "bytes": 6786178,
+      "sha256": "54801f1626772eb933a9cc34934b469f6373fb11e3621715c50292f93cf134c1"
+    },
+    {
+      "file": "coordinates-6.txt.gz",
+      "records": 219655,
+      "bytes": 6773867,
+      "sha256": "719108f9c1e965f41af1037f7dccf7a634129515261c7ae0a76f8c555b37027c"
+    },
+    {
+      "file": "coordinates-7.txt.gz",
+      "records": 220775,
+      "bytes": 6791289,
+      "sha256": "1044b86d1f08b0297626b89d4406477020d1f0c8c6a292839fd97e056fa684c3"
+    }
+  ],
+  "fields": {
+    "rational": {
+      "classes": 1762634,
+      "markings": 17614923,
+      "chamberOrbits": 65827390,
+      "sha256": "1cb7e2ebd06f3b37408825d1b203a34b2d6497be35e396885516ce69d42845a6"
+    },
+    "nonreal": {
+      "classes": 35776,
+      "markings": 357396,
+      "chamberOrbits": 1346454,
+      "sha256": "991cd6a1eebefcac97689dccd33e12a423bdb9804284a07ce7ad94cb2fcfcc20"
+    }
+  }
+}

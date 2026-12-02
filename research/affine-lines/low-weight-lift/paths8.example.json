@@ -1,0 +1,30 @@
+{
+  "fields": [
+    [
+      "cache/weight10-fields.jsonl",
+      "research/affine-lines/weight-ten-fields/reference.json"
+    ],
+    [
+      "cache/weight11-fields.jsonl",
+      "research/affine-lines/weight-eleven-fields/reference.json"
+    ]
+  ],
+  "base_cache": "cache/four-triple-lift",
+  "four_lift": "research/affine-lines/four-triple-lift",
+  "transfer_library": "research/affine-lines/stratified-lift",
+  "remarking": "research/affine-lines/remarking",
+  "remark_blocks": "cache/remarking/blocks",
+  "order_baseline": "cache/real-order-types/lower-final.json",
+  "perles_geometry": "research/affine-lines/perles-extensions/geometry/reference.json",
+  "perles_types": "cache/perles-extensions/types.jsonl",
+  "dense_real": "research/affine-lines/dense-fields/solve/all-real.jsonl",
+  "dense_full": "research/affine-lines/dense-fields/full-reference.json",
+  "pencil": "research/affine-lines/ten-point-order-types/pencil.cjs",
+  "real_sector_upper": "research/affine-lines/sector-upper/tail-bounds.json",
+  "obstruction_upper": "research/affine-lines/ten-point-specializations/reference.json",
+  "order_reference": "research/affine-lines/real-order-types/reference.json",
+  "compact": [
+    "weight9-summary.json",
+    "weight8-summary.json"
+  ]
+}
