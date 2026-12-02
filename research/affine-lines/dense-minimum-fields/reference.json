@@ -1,0 +1,32 @@
+{
+  "dense": [
+    [
+      52,
+      410,
+      1203
+    ],
+    [
+      32,
+      276,
+      884
+    ],
+    [
+      10,
+      94,
+      311
+    ]
+  ],
+  "perles": 111,
+  "cubic": [
+    "69ef502d5048f25099d76bbcba4debba1bf2e3f2f1f217f2",
+    "69ef502d5048f250ead76bbcba4debba1bf2e3f2f1ef17f2",
+    "69ef502d5099f250ead76bbcba49ea6900f2e3f2f1ef17f2",
+    "69ef4ec54ee0d84ee0b7bbbc4aed454500ecbc8941e114d7",
+    "78da48e748ea8d48eb8d8d694e4948a04edae3a48fb6e350",
+    "7ad8ea33ea0005ea180b994e0100b100a1d8488dd8494700",
+    "7ad8ea33ea0008ea0f0b994e0001a251f2d809068705e900",
+    "7ad8ea33ea0008ea0f0b994e0053a4bdf2d809068705e900",
+    "7ad8ea33ea0108ea0f08994e0102b100e9d8120fd80b4700",
+    "69ef4fe85099d850edd86bbcba48489f09f2ecbfa1efadf2"
+  ]
+}
