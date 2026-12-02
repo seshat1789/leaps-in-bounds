@@ -1,0 +1,14 @@
+{
+  "nonreal": {
+    "chamberOrbits": 490743,
+    "classes": 13455,
+    "markings": 134287,
+    "sha256": "f597f1bb8ac1c8c471c789aacdb84577da1502d38be5c0bd1ac2cbdcf854593b"
+  },
+  "rational": {
+    "chamberOrbits": 12520737,
+    "classes": 346514,
+    "markings": 3460567,
+    "sha256": "d0da3757bcaca65c4bd9ff529cbcd7cdb7dd176e44bd56addb5c8d6a74e2b2f5"
+  }
+}

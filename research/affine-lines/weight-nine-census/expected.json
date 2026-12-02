@@ -1,0 +1,26 @@
+{
+  "9": {
+    "classes": 359969,
+    "markings": 3594854,
+    "chamberOrbits": 13011480,
+    "mass": "2155715/6",
+    "sha256": "e2fab940eef52f19bff63808eda82c847979029e92e8c972363552d802bf8bdb",
+    "positive": {
+      "parents": 105074,
+      "extensions": 3637715,
+      "mass": "10749419/3"
+    },
+    "negative": {
+      "parents": 131,
+      "extensions": 10817,
+      "mass": "29156/3"
+    },
+    "allDeletionMass": "10778575/3",
+    "shapes": 1399,
+    "historic": {
+      "count": 13455,
+      "marks": 134287,
+      "orbits": 490743
+    }
+  }
+}
