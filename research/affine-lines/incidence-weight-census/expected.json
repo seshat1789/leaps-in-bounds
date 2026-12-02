@@ -1,0 +1,50 @@
+{
+  "10": {
+    "classes": 45106,
+    "markings": 448958,
+    "chamberOrbits": 1570133,
+    "mass": "134443/3",
+    "sha256": "2be501534a6d5463d48c44454700281f90b39340acba8858640478e9387b466f",
+    "positive": {
+      "parents": 31268,
+      "extensions": 460415,
+      "mass": "445863"
+    },
+    "negative": {
+      "parents": 63,
+      "extensions": 2604,
+      "mass": "6841/3"
+    },
+    "allDeletionMass": "1344430/3",
+    "historic": {
+      "count": 3382,
+      "marks": 33640,
+      "orbits": 118928
+    },
+    "shapes": 1212
+  },
+  "11": {
+    "classes": 3212,
+    "markings": 31596,
+    "chamberOrbits": 106154,
+    "mass": "3135",
+    "sha256": "5322f0eb6b5269e8b6daa0478a0ea0e6e66cfe649838b92fff88cd2dba88e2a2",
+    "positive": {
+      "parents": 5176,
+      "extensions": 33862,
+      "mass": "31056"
+    },
+    "negative": {
+      "parents": 19,
+      "extensions": 357,
+      "mass": "294"
+    },
+    "allDeletionMass": "31350",
+    "historic": {
+      "count": 493,
+      "marks": 4895,
+      "orbits": 16675
+    },
+    "shapes": 543
+  }
+}
