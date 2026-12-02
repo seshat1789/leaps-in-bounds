@@ -1,0 +1,41 @@
+[
+  {
+    "lines": 36,
+    "vertexLower": 63,
+    "vertices": 353,
+    "pairLower": 2592,
+    "pairs": 16532,
+    "agreementLower": 504,
+    "agreement": 19974,
+    "tests": {
+      "equal": 1578,
+      "distinct": 49596
+    }
+  },
+  {
+    "lines": 20,
+    "vertexLower": 14,
+    "vertices": 60,
+    "pairLower": 600,
+    "pairs": 1476,
+    "agreementLower": 184,
+    "agreement": 1536,
+    "tests": {
+      "equal": 360,
+      "distinct": 4428
+    }
+  },
+  {
+    "lines": 9,
+    "vertexLower": 0,
+    "vertices": 0,
+    "pairLower": 72,
+    "pairs": 72,
+    "agreementLower": 0,
+    "agreement": 0,
+    "tests": {
+      "equal": 48,
+      "distinct": 216
+    }
+  }
+]
