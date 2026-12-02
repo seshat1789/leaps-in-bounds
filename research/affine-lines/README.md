@@ -12,6 +12,7 @@
 | How many ten-point projective types have incidence weight ten or eleven? | 45,106 at weight ten and 3,212 at weight eleven | [Enumeration and independent all-deletion count](incidence-weight-census) |
 | Which of the 3,212 weight-eleven types are realizable? | 2,600 admit rational coordinates, 119 are real and necessarily irrational, and 493 are nonrealizable | [Coordinates, arithmetic obstructions and replay](weight-eleven-fields) |
 | Which of the 45,106 weight-ten types are realizable? | 41,687 admit rational coordinates, 37 are real and necessarily irrational, and 3,382 are nonrealizable | [Integer matrices and field replay](weight-ten-fields) |
+| How many real ten-point types require irrational coordinates? | Exactly 198 projective types, giving 6,349 affine point order types or 1,878 arrangements of nine affine lines | [Rational approximation theorem and field-gap arithmetic](rational-density) |
 
 Point order types here have distinct, spanning points and identify relabelings and reflections. A marked projective line specifies a horizon in the affine line count. A projective chamber specifies an acyclic point order type. The original classification of projective types on nine points is due to Fukuda, Miyata and Moriyama. The nine-point order-type replay reproduces their published 15,287,993 realizable types. [Published classification](https://arxiv.org/abs/1204.0645) · [Nine-point control](nine-point-order-types)
 
