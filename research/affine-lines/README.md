@@ -6,8 +6,8 @@
 |---|---|---|
 | How many types of eight real affine lines are there? | 4,132,609, including exactly 4,132,604 realizable with integer coefficients | [Eight-line chart generator](#eight-line-archives-and-replay) |
 | How many abstract order types are there on ten planar points, allowing collinear triples? | 3,941,113,122 | [Enumeration, proof and independent signed audit](ten-point-order-types) |
-| How many of those ten-point types admit real coordinates? | Between 3,731,211,126 and 3,924,160,291 | [Main realizability calculation](real-order-types) · [Weight-eight refinement](low-weight-lift) |
-| How many types of nine real affine lines are there? | Between 898,137,962 and 946,108,464 | [Lower bounds and extension to twelve lines](four-triple-lift) · [Upper bound](ten-point-specializations) · [Weight-eight refinement](low-weight-lift) |
+| How many of those ten-point types admit real coordinates? | Between 3,731,268,840 and 3,924,160,291 | [Main realizability calculation](real-order-types) · [Three-support refinement](three-support-lift) |
+| How many types of nine real affine lines are there? | Between 898,153,480 and 946,108,464 | [Lower bounds and extension to twelve lines](four-triple-lift) · [Upper bound](ten-point-specializations) · [Three-support refinement](three-support-lift) |
 | Which ten-point types with many incidences can be drawn over the rationals? | For total incidence weight at least 12, 52 of 123 projective types are rational, 42 require irrational coordinates, and 29 are nonrealizable | [Complete field classification and cubic example](dense-fields) |
 | How many ten-point projective types have incidence weight ten or eleven? | 45,106 at weight ten and 3,212 at weight eleven | [Enumeration and independent all-deletion count](incidence-weight-census) |
 | Which of the 3,212 weight-eleven types are realizable? | 2,600 admit rational coordinates, 119 are real and necessarily irrational, and 493 are nonrealizable | [Coordinates, arithmetic obstructions and replay](weight-eleven-fields) |

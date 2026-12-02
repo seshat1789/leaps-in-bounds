@@ -1,0 +1,14 @@
+# Adding two complete three-line support sectors to the weight-eight lower bound
+
+The two signed catalogues contain 1,859 common rational types. Their union has 57,032 distinct rational signed keys. We omit 12,352 keys whose incidence shape already belongs to an exact weight-eight-or-higher or at-most-two-rich-line sector. The remaining 44,680 types cover 18 complete shapes, each containing at least three rich lines and having weight below eight. The support conditions depend only on incidences, so the complete signed census supplies every realizable class of each selected shape.
+
+Generate the two signed family outputs using the [three-line support census](../three-line-supports). The earlier [lower-weight lift](../low-weight-lift) supplies the two compact summary files. Copy paths.example.json to the directory containing the research and cache directories, then adjust paths to any inputs stored elsewhere. Use the existing weight-eight lift for all original inputs and compact weight summaries. The following commands run from this directory. The first generates selected.json with the independently checkable mass, exact marking counts by degree, chamber sum and symmetry correction per selected shape. For the second, configure paths.example.json as in the earlier weight-eight lift.
+
+    python select_support.py COVERED_OUT DISJOINT_OUT REMARKING_LIBRARY PENCIL.cjs PRIOR_W8_REAL_MASSES.tsv .
+    python replay.py paths.example.json NEW_CACHE --independent
+
+The new table replaces the previous reciprocal stabilizer mass once per whole shape; 16 of 18 masses increase. The nine-line endpoint substitutes exact degree-color counts then compares the existing remarking bounds bin by bin. The 10–12 line transfer uses the original direct and isolated-point lifts. For ten-point planar order types, each affected incidence-size profile formerly had its table mass and zero symmetry correction. The contribution may be recomputed either as the revised total mass times its face count plus the new symmetry correction, or as the exact selected chamber count plus the earlier mass bound for all other shapes in that profile. The two formulas agree in every affected profile.
+
+The current lower bounds are 898,153,480, 237,349,552,730, 88,117,458,850,994 and 40,431,439,934,885,449 for 9–12 real affine lines. On ten spanning affine points the lower bound is 3,731,268,840. OpenAI Codex with GPT-6.2 Astra researchers prepared and cross-checked the computation.
+
+Relative to the complete weight-eight replay, both fields gain 15,518, 280,953, 120,853,328 and 53,539,272,384 at 9–12 lines, and 57,714 ten-point order types. The independent computation rebuilt only the 17 modified degree-profile bins for nine lines, repeated the ten-line marked-transfer calculation, and checked isolation counts through the separate audit at 11 and 12 lines. The rational upper endpoint calculations are independent of this refinement of the lower bounds.
