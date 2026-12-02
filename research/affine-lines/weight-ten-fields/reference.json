@@ -1,0 +1,20 @@
+{
+  "irrationalPerles": {
+    "classes": 37,
+    "markings": 338,
+    "chamberOrbits": 1175,
+    "sha256": "c5d91540020c9ad1353d799c5d17cdb0ad8ca05f8d87c2396bc109afaa4d74fe"
+  },
+  "nonreal": {
+    "classes": 3382,
+    "markings": 33640,
+    "chamberOrbits": 118928,
+    "sha256": "eda76475e8e3becbf3c1016b851168cd55c159299b2cf4ad1654ff6d38b99863"
+  },
+  "rational": {
+    "classes": 41687,
+    "markings": 414980,
+    "chamberOrbits": 1450030,
+    "sha256": "4f6bddef148c5724608e1a0af5600d171312e31f469ad16640e14692f5c96d8d"
+  }
+}
