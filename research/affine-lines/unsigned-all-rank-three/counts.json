@@ -1,0 +1,350 @@
+{
+  "3": {
+    "simple_types": {
+      "all": 1,
+      "Q": 1,
+      "R": 1,
+      "C": 1,
+      "some": 1,
+      "char2": 1,
+      "char3": 1,
+      "char5": 1,
+      "char7plus": 1
+    },
+    "nonsimple_types": {},
+    "labelled_simple": {
+      "all": 1,
+      "Q": 1,
+      "R": 1,
+      "C": 1,
+      "some": 1,
+      "char2": 1,
+      "char3": 1,
+      "char5": 1,
+      "char7plus": 1
+    },
+    "labelled_nonsimple": {}
+  },
+  "4": {
+    "simple_types": {
+      "all": 2,
+      "Q": 2,
+      "R": 2,
+      "C": 2,
+      "some": 2,
+      "char2": 2,
+      "char3": 2,
+      "char5": 2,
+      "char7plus": 2
+    },
+    "nonsimple_types": {
+      "all": 2,
+      "Q": 2,
+      "R": 2,
+      "C": 2,
+      "some": 2,
+      "char2": 2,
+      "char3": 2,
+      "char5": 2,
+      "char7plus": 2
+    },
+    "labelled_simple": {
+      "all": 5,
+      "Q": 5,
+      "R": 5,
+      "C": 5,
+      "some": 5,
+      "char2": 5,
+      "char3": 5,
+      "char5": 5,
+      "char7plus": 5
+    },
+    "labelled_nonsimple": {
+      "all": 10,
+      "Q": 10,
+      "R": 10,
+      "C": 10,
+      "some": 10,
+      "char2": 10,
+      "char3": 10,
+      "char5": 10,
+      "char7plus": 10
+    }
+  },
+  "5": {
+    "simple_types": {
+      "all": 4,
+      "Q": 4,
+      "R": 4,
+      "C": 4,
+      "some": 4,
+      "char2": 4,
+      "char3": 4,
+      "char5": 4,
+      "char7plus": 4
+    },
+    "nonsimple_types": {
+      "all": 9,
+      "Q": 9,
+      "R": 9,
+      "C": 9,
+      "some": 9,
+      "char2": 9,
+      "char3": 9,
+      "char5": 9,
+      "char7plus": 9
+    },
+    "labelled_simple": {
+      "all": 31,
+      "Q": 31,
+      "R": 31,
+      "C": 31,
+      "some": 31,
+      "char2": 31,
+      "char3": 31,
+      "char5": 31,
+      "char7plus": 31
+    },
+    "labelled_nonsimple": {
+      "all": 140,
+      "Q": 140,
+      "R": 140,
+      "C": 140,
+      "some": 140,
+      "char2": 140,
+      "char3": 140,
+      "char5": 140,
+      "char7plus": 140
+    }
+  },
+  "6": {
+    "simple_types": {
+      "all": 9,
+      "Q": 9,
+      "R": 9,
+      "C": 9,
+      "some": 9,
+      "char2": 9,
+      "char3": 9,
+      "char5": 9,
+      "char7plus": 9
+    },
+    "nonsimple_types": {
+      "all": 29,
+      "Q": 29,
+      "R": 29,
+      "C": 29,
+      "some": 29,
+      "char2": 29,
+      "char3": 29,
+      "char5": 29,
+      "char7plus": 29
+    },
+    "labelled_simple": {
+      "all": 352,
+      "Q": 352,
+      "R": 352,
+      "C": 352,
+      "some": 352,
+      "char2": 352,
+      "char3": 352,
+      "char5": 352,
+      "char7plus": 352
+    },
+    "labelled_nonsimple": {
+      "all": 1701,
+      "Q": 1701,
+      "R": 1701,
+      "C": 1701,
+      "some": 1701,
+      "char2": 1701,
+      "char3": 1701,
+      "char5": 1701,
+      "char7plus": 1701
+    }
+  },
+  "7": {
+    "simple_types": {
+      "all": 23,
+      "Q": 22,
+      "R": 22,
+      "C": 22,
+      "some": 23,
+      "char2": 22,
+      "char3": 22,
+      "char5": 22,
+      "char7plus": 22
+    },
+    "nonsimple_types": {
+      "all": 85,
+      "Q": 85,
+      "R": 85,
+      "C": 85,
+      "some": 85,
+      "char2": 85,
+      "char3": 85,
+      "char5": 85,
+      "char7plus": 85
+    },
+    "labelled_simple": {
+      "all": 8389,
+      "Q": 8359,
+      "R": 8359,
+      "C": 8359,
+      "some": 8389,
+      "char2": 8179,
+      "char3": 8359,
+      "char5": 8359,
+      "char7plus": 8359
+    },
+    "labelled_nonsimple": {
+      "all": 25053,
+      "Q": 25053,
+      "R": 25053,
+      "C": 25053,
+      "some": 25053,
+      "char2": 25053,
+      "char3": 25053,
+      "char5": 25053,
+      "char7plus": 25053
+    }
+  },
+  "8": {
+    "simple_types": {
+      "all": 68,
+      "Q": 65,
+      "R": 65,
+      "C": 66,
+      "some": 68,
+      "char2": 64,
+      "char3": 66,
+      "char5": 66,
+      "char7plus": 66
+    },
+    "nonsimple_types": {
+      "all": 257,
+      "Q": 255,
+      "R": 255,
+      "C": 255,
+      "some": 257,
+      "char2": 254,
+      "char3": 255,
+      "char5": 255,
+      "char7plus": 255
+    },
+    "labelled_simple": {
+      "all": 433038,
+      "Q": 430278,
+      "R": 430278,
+      "C": 431118,
+      "some": 433038,
+      "char2": 411198,
+      "char3": 431118,
+      "char5": 431118,
+      "char7plus": 431118
+    },
+    "labelled_nonsimple": {
+      "all": 589179,
+      "Q": 588099,
+      "R": 588099,
+      "C": 588099,
+      "some": 589179,
+      "char2": 581619,
+      "char3": 588099,
+      "char5": 588099,
+      "char7plus": 588099
+    }
+  },
+  "9": {
+    "simple_types": {
+      "all": 383,
+      "Q": 362,
+      "R": 363,
+      "C": 370,
+      "some": 379,
+      "char2": 343,
+      "char3": 367,
+      "char5": 370,
+      "char7plus": 370
+    },
+    "nonsimple_types": {
+      "all": 892,
+      "Q": 879,
+      "R": 879,
+      "C": 881,
+      "some": 892,
+      "char2": 865,
+      "char3": 881,
+      "char5": 881,
+      "char7plus": 881
+    },
+    "labelled_simple": {
+      "all": 50166353,
+      "Q": 49360553,
+      "R": 49451273,
+      "C": 49701593,
+      "some": 49989953,
+      "char2": 45915113,
+      "char3": 49278233,
+      "char5": 49701593,
+      "char7plus": 49701593
+    },
+    "labelled_nonsimple": {
+      "all": 28802587,
+      "Q": 28655887,
+      "R": 28655887,
+      "C": 28693687,
+      "some": 28802587,
+      "char2": 27662287,
+      "char3": 28693687,
+      "char5": 28693687,
+      "char7plus": 28693687
+    }
+  },
+  "10": {
+    "simple_types": {
+      "all": 5249,
+      "Q": 4897,
+      "R": 4942,
+      "C": 5019,
+      "some": 5094,
+      "char2": 4442,
+      "char3": 4937,
+      "char5": 5003,
+      "char7plus": 5019
+    },
+    "nonsimple_types": {
+      "all": 4788,
+      "Q": 4670,
+      "R": 4674,
+      "C": 4706,
+      "some": 4773,
+      "char2": 4460,
+      "char3": 4687,
+      "char5": 4706,
+      "char7plus": 4706
+    },
+    "labelled_simple": {
+      "all": 13480967629,
+      "Q": 12880460389,
+      "R": 13009010629,
+      "C": 13136644429,
+      "some": 13220576029,
+      "char2": 11665374829,
+      "char3": 12924897229,
+      "char5": 13079793229,
+      "char7plus": 13136644429
+    },
+    "labelled_nonsimple": {
+      "all": 3388436546,
+      "Q": 3340573346,
+      "R": 3345562946,
+      "C": 3360300746,
+      "some": 3378734546,
+      "char2": 3126898346,
+      "char3": 3337015946,
+      "char5": 3360300746,
+      "char7plus": 3360300746
+    }
+  }
+}

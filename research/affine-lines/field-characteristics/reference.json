@@ -1,0 +1,124 @@
+{
+  "patterns": [
+    {
+      "kind": "all_except",
+      "primes": [],
+      "count": 4360
+    },
+    {
+      "kind": "all_except",
+      "primes": [
+        2
+      ],
+      "count": 560
+    },
+    {
+      "kind": "all_except",
+      "primes": [
+        2,
+        3
+      ],
+      "count": 62
+    },
+    {
+      "kind": "all_except",
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "count": 10
+    },
+    {
+      "kind": "all_except",
+      "primes": [
+        2,
+        5
+      ],
+      "count": 9
+    },
+    {
+      "kind": "all_except",
+      "primes": [
+        3
+      ],
+      "count": 18
+    },
+    {
+      "kind": "only",
+      "primes": [],
+      "count": 155
+    },
+    {
+      "kind": "only",
+      "primes": [
+        2
+      ],
+      "count": 64
+    },
+    {
+      "kind": "only",
+      "primes": [
+        3
+      ],
+      "count": 8
+    },
+    {
+      "kind": "only",
+      "primes": [
+        5
+      ],
+      "count": 3
+    }
+  ],
+  "algebraic_closure_counts": {
+    "2": 4442,
+    "3": 4937,
+    "5": 5003,
+    "7": 5019
+  },
+  "finite_fields": {
+    "3": {
+      "matroids": 2,
+      "pgl_orbits": 2,
+      "determinants": 240,
+      "by_char_zero": {
+        "unorientable-noncomplex": 2
+      }
+    },
+    "4": {
+      "matroids": 18,
+      "pgl_orbits": 19,
+      "determinants": 2160,
+      "by_char_zero": {
+        "unorientable-noncomplex": 7,
+        "rational": 5,
+        "complex-nonreal": 4,
+        "real-quadratic": 2
+      }
+    },
+    "5": {
+      "matroids": 168,
+      "pgl_orbits": 174,
+      "determinants": 20160,
+      "by_char_zero": {
+        "real-quadratic": 12,
+        "rational": 139,
+        "unorientable-noncomplex": 3,
+        "complex-nonreal": 11,
+        "real-cubic": 3
+      }
+    },
+    "7": {
+      "matroids": 3121,
+      "pgl_orbits": 8079,
+      "determinants": 374520,
+      "by_char_zero": {
+        "rational": 3056,
+        "complex-nonreal": 43,
+        "real-quadratic": 12,
+        "real-cubic": 10
+      }
+    }
+  }
+}

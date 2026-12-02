@@ -1,0 +1,29 @@
+{
+  "3": {
+    "total": 2,
+    "characteristic_only_indices": [
+      4842,
+      4951
+    ]
+  },
+  "4": {
+    "total": 18,
+    "characteristic_only_indices": [
+      2775,
+      3680,
+      4600,
+      4873,
+      4926,
+      4942,
+      6911
+    ]
+  },
+  "5": {
+    "total": 168,
+    "characteristic_only_indices": [
+      1601,
+      3677,
+      4821
+    ]
+  }
+}
