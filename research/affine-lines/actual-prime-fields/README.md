@@ -38,3 +38,5 @@ Together these reductions give 379 candidate boundary pairs. The replay verifies
 ## Densities
 
 For unramified primes, a polynomial has a linear factor precisely when Frobenius fixes a root. The Chebotarev density theorem gives the proportion of Galois-group elements fixing at least one root. Finite exceptions leave this density unchanged. The nontrivial quadratic character splits half the primes. The cyclotomic field has a regular action of its order-four Galois group. The discriminants of the ten primitive cubics are −23 (eight cases), −44 and 49. The nine nonsquare-discriminant cubics have Galois group S₃, whose identity and three transpositions fix a root. The square-discriminant irreducible cubic has group C₃, whose identity alone fixes a root. [Stevenhagen and Lenstra, *Chebotarëv and his density theorem*](https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1996d/cheb.pdf)
+
+A separate certificate gives the exact prime-field rule for the free ten-point extension of the Perles configuration, catalogue row 3671. [Proof and replay](free-perles/README.md)
