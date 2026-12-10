@@ -23,3 +23,5 @@ For each new intersection, take the twelve collinear triples on the original nin
 Run `python replay.py /path/to/r03n10.txt.xz --direct` in this directory of the research fork. Python 3 performs the catalogue search and checks its SHA-256. With `--direct`, Node.js also enumerates every position for both roots when present at q = 4, 5, 9, 11, 16, 19 and 25. For a different directory layout, use `--geometry` and `--family` as shown by `--help`. [Replay script](replay.py) · [Original catalogue file](https://github.com/gmou3/matroid-database/blob/HEAD/src/matroid_database/_all/r03n10.txt.xz)
 
 OpenAI Codex prepared this certificate. A separate GPT-6.2 Astra researcher independently identified all five rows by exact isomorphism search from direct finite-plane placements. The source catalogue is due to [Matsumoto, Moriyama, Imai and Bremner](https://doi.org/10.1007/s00454-011-9388-y).
+
+Each of these five types has a unique unlabelled projective realization class. [Stabilizers, label-preserving classes and two orbit checks](orbits/README.md)
