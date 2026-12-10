@@ -32,4 +32,6 @@ Run `python replay.py /path/to/r03n10.txt.xz` in this directory of the research 
 
 Run `node direct-f4.cjs` for a standalone check without the catalogue. It applies all 60,480 projective transformations in PG(2,4) to a base, deduplicates the 30,240 resulting nine-point sets, and adds each remaining point. It finds 60,480 ten-point subsets with one deletion, 120,960 with two, 6,048 with five and 5,040 with six, giving 192,528 in total. [Direct subset enumeration](direct-f4.cjs)
 
+Run `node direct-f5.cjs` to enumerate the other exceptional characteristic. For a fixed horizon, the verifier constructs all affine frames with the unique root t = 3 and obtains 3,000 distinct bases. Moving the horizon through all 31 lines gives 93,000 bases. Adding one point yields 1,953,000 subsets with one deletion and 18,600 with five, for a total of 1,971,600. [Direct enumeration in PG(2,5)](direct-f5.cjs)
+
 OpenAI Codex prepared this certificate. A separate GPT-6.2 Astra researcher independently checked the four deletion multiplicities and the explicit PG(2,4) enumeration.
