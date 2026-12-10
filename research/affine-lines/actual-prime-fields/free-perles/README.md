@@ -44,3 +44,5 @@ At p = 5 the nine-point configuration still has exactly the required incidences.
 Run `python replay.py` with standard Python 3 and assertions enabled. To compare all 120 triples with the original compressed source file, run `python replay.py /path/to/r03n10.txt.xz`. The replay checks the file's SHA-256, matches the original row, reproduces both norm histograms, exhausts the affine plane at 5, and checks that each root at 11 permits 18 choices. [Verification script](replay.py)
 
 OpenAI Codex prepared this certificate with an independent GPT-6.2 Astra check. The nine-point configuration and its quadratic constraint are classical. [Perles configuration in the literature](https://arxiv.org/abs/2408.09370)
+
+For a fixed realization over any finite field admitting it, the number of free positions is known exactly. [Count, small-characteristic exceptions and replay](finite-count/README.md)
