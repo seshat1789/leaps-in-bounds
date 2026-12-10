@@ -9,6 +9,8 @@ The calculations below cover construction, saturation and the maximum extension 
 
 - Fix only the 1,106 points comprising the central and adjacent layers and the two poles, and allow all the other centers to move anywhere. At most 48 more unit vectors fit. Every allowable vector lies in one of 48 open spherical caps of radius 30 degrees. The submitted construction attains the upper bound. Run `node core.cjs` to check the seven inequalities and their exact maximization. [Fixed-core proof](core.md).
 
+- The 1,106-point core is collectively jammed up to rotation. All 48 other centers can move independently through an open 576-dimensional family. Every continuous rearrangement starting here keeps a congruent copy of the core, so the 48-point extension bound continues to apply. Run `node stress.cjs`, `python bar_rank.py` and `python mobility.py` for the integer certificates. [Rigidity and mobility proofs](rigidity.md).
+
 PackingStar reported a rational 1,146-point construction in the same dimension. The coordinates here are a rational modification of the 1,154-point Zinoviev–Ericson configuration. [PackingStar paper](https://arxiv.org/abs/2511.13391) · [Zinoviev and Ericson](https://www.mathnet.ru/eng/ppi457).
 
 OpenAI Codex derived the rational rotation and the fixed-center saturation proof. Independent verification used the project’s unmodified integer witness checker and a separate exact subdivision covering all 4,096 sign choices.

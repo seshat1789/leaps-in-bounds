@@ -1,0 +1,43 @@
+# Positive stress on the 1,106-point core and the jamming implication
+
+Use the integer coordinates pᵢ with squared norm 16 obtained by dividing the original certificate coordinates by 11 and retaining the core. The 59,568 contacting pairs have pᵢ·pⱼ=8. For each undirected contact {i,j}, the supplied positive integer weight wᵢⱼ satisfies, at every vertex,
+
+    ∑ⱼ wᵢⱼ (2pⱼ−pᵢ) = 0.
+
+Run `node stress.cjs` to check the equilibrium weights. The program expands the weights using 32 explicitly checked symmetries and checks all 14,378 scalar equilibrium identities at the original 1,106 vertices using integers. The 3,360 orbit weights range from 94,384 to 1,715,024. The weights were found by projecting onto the space of equilibrium stresses and then recovering strictly positive integer weights. The verification requires only the integer witness, the actions and weights files, and Node.js built-in libraries.
+
+## From infinitesimal bars to a locally isolated code
+
+A feasible first-order velocity field u has pᵢ·uᵢ=0 and pᵢ·uⱼ+pⱼ·uᵢ≤0 on contacts. Pairing all equilibrium equations with uᵢ and summing gives
+
+    0 = 2 ∑_{i<j, contact} wᵢⱼ (pᵢ·uⱼ+pⱼ·uᵢ).
+
+All summands have the same weak sign and strictly positive weights. Thus every contact derivative vanishes. The separate exact bar-rank certificate has rank 14,300 out of 14,378 real coordinate variables, leaving nullity 78. A nonzero minor modulo 3 remains nonzero over the rationals and reals. The 1,106 points span all thirteen dimensions, so the velocities uᵢ=Apᵢ from skew-symmetric real 13-by-13 matrices form a 78-dimensional subspace of the bar kernel. Consequently every feasible first-order velocity is an infinitesimal rotation.
+
+For completeness, suppose there were noncongruent feasible labelled tuples approaching the original P. For each tuple Q, choose an orthogonal image of P minimizing the sum of squared displacement distances; a minimizer exists by compactness. Apply its inverse to Q, so P itself is a minimizing image, and set ε=||Q−P|| in the product Euclidean norm. Then ε>0 tends to zero. A subsequence of U=(Q−P)/ε converges to a unit product vector u. Expanding each fixed squared norm and each active inner-product inequality, dividing by ε and passing to the limit gives the tangency and contact conditions above. On the other hand, for any skew A the function ||Q−exp(sA)P||² is minimized at s=0. Differentiating gives ∑ᵢ(Qᵢ−pᵢ)·Apᵢ=0 exactly. Hence u is orthogonal to the entire infinitesimal rotation space. It belongs to this same space by the rank and stress argument; this contradicts its unit norm. Thus P is locally isolated modulo orthogonal transformations. The proof also works with SO(13), which is compact, if congruence is restricted to rotations.
+
+For unlabelled configurations with the same number of points, sufficiently small neighborhoods of the distinct core centers are pairwise disjoint. Convergence as sets allows a unique matching to these neighborhoods and gives labelled convergence. The isolation result therefore applies to the unlabelled core as well.
+
+Cohn, Jiao, Kumar and Torquato, “Rigidity of spherical codes” (2011), Section 2, gives the general infinitesimal-jamming framework. They list the 13-dimensional value 1,154 and attribute it to Zinoviev and Ericson. Their reported record-code rigidity results for dimensions four through twelve do not identify the 1,106-point core considered here. https://doi.org/10.2140/gt.2011.15.2235
+
+OpenAI Codex constructed and verified this stress certificate.
+
+## Exact bar rank
+
+Run `python bar_rank.py` with standard Python 3. It reads `rigid-seed.json` and the submitted witness. Divide each nonzero integer point pᵢ by its coordinate gcd gᵢ, writing qᵢ=pᵢ/gᵢ. Write the velocity as gᵢwᵢ. Dividing the tangency equation by gᵢ² and a contact equation by gᵢgⱼ gives qᵢ·wᵢ=0 and qⱼ·wᵢ+qᵢ·wⱼ=0. Thus the integer system in the checker is equivalent over the reals.
+
+For 326 specified centers the checker reduces these rows modulo 3 by exact Gaussian elimination. The rank is 4,160, leaving 78 dimensions. The points span 13 dimensions, so all 78 infinitesimal rotations are independent. Since a minor nonzero modulo 3 is nonzero over the reals, every motion of this seed satisfying the bar equations is a rotation. Subtract that rotation. A remaining center now has zero velocity whenever its position and its already fixed contact neighbors span 13 dimensions. Two such rounds fix 768 and then 12 additional centers. The kernel on all 1,106 centers consists exactly of rotations.
+
+## Consequence for continuous rearrangements
+
+Passing to configurations modulo common orthogonal motions, the core is an isolated point. Its class is also closed because its orthogonal orbit is compact. A continuous path of feasible configurations starting at this core stays in its congruence class. Consequently any continuous rearrangement of the complete packing that keeps every sphere touching the central sphere still contains a congruent copy of the core. The [fixed-core upper bound](core.md) limits that rearranged configuration to 1,154 spheres.
+
+## Moving all 48 added centers independently
+
+Although the core is collectively jammed, all 48 added centers can release their contacts. With the core fixed, the resulting configurations contain an open subset of the product of 48 copies of the unit 12-sphere. Its dimension is 576. The fixed, labelled core spans thirteen dimensions, so quotienting by rotations removes no parameters from this family.
+
+Write an added unit vector as p = (2s uᵢ, 22t)/44 with independent signs s and t. Choose the first coordinate k of the next four-coordinate quaternion block, cycling through the three blocks. The horizontal unit vector q = t eₖ is perpendicular to p. Move all added points simultaneously along p(θ) = cos(θ)p + sin(θ)q for 0 ≤ θ ≤ 2 arctan(1/64). The original positive-height pole contact opens as θ grows. Two centers with the same horizontal vector and opposite heights choose opposite q, giving dot product cos²(θ)/2 − sin²(θ). All other pairs involving an added center start strictly below 1/2. Their original coordinates and the bound sin(θ) ≤ 1/32 give strict inequalities throughout the path; the script checks these bounds for each pair.
+
+The endpoint has rational coordinates because its cosine and sine are 4095/4097 and 128/4097. All 59,568 core contacts persist in every continuous rearrangement starting here. The endpoint attains exactly this many contacts, proving that it is the minimum over the path component. The exact minimum of 1/2 minus the inner product over the 54,216 pairs involving an added center is 1/4097. Small independent movements of the 48 centers therefore preserve every separation inequality. In particular every center can move through a Euclidean chord of less than 1/8194 independently on its unit sphere around the endpoint.
+
+Run `python mobility.py` to check the entire arc, the endpoint, the release of all 72 affected contacts, and the rank of the fixed core. OpenAI Codex derived the arc and verified it independently by integer arithmetic.
