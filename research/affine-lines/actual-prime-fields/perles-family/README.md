@@ -42,3 +42,5 @@ Run `python replay.py` from this directory in a checkout of the research fork. T
 OpenAI Codex prepared the classification. A separate GPT-6.2 Astra researcher independently enumerated the small planes and tested both roots wherever both exist. The table counts unsigned matroid incidence patterns. The catalogue is due to [Matsumoto, Moriyama, Imai and Bremner](https://doi.org/10.1007/s00454-011-9388-y).
 
 The nine additional positions in characteristic 2 and six in characteristic 5 realize exactly five additional catalogue types. [Catalogue rows and certificate](exceptional/README.md)
+
+Accounting for repeated Perles deletions gives the number of literal unlabelled ten-point subsets of each type in the whole projective plane. [Whole-plane counts and PG(2,4) enumeration](subsets/README.md)
