@@ -41,3 +41,5 @@ Choose once and for all a Perles deletion of the labelled row and an identificat
 Run `python labels.py /path/to/r03n10.txt.xz` in this directory of the research fork. The verifier checks the catalogue SHA-256, computes incidence automorphism orders by matching all triple data, tests the ten possible deletions per row, and checks all 63 polynomial identities. Add `--json` for coefficient triples [a,b,c] meaning aq²+bq+c. [Replay script](labels.py)
 
 OpenAI Codex prepared this certificate. A separate GPT-6.2 Astra researcher independently enumerated the incidence automorphisms of all 21 rows, recovering the same three factors A/d.
+
+Allowing field automorphisms gives semilinear classes and their minimal fields of definition. [Frobenius descent and query tool](../semilinear/README.md)
