@@ -50,3 +50,5 @@ There are 24 simple abstract extension types in the full catalogue. Three are im
 Row 6797 has five Perles deletions and one unlabelled projective orbit. Its projective stabilizer has order 10 or 20 depending on the characteristic. [Group action and proof](five-deletions/README.md)
 
 The complete unlabelled projective orbit table counts all 21 field-realizable rows over each finite field. [Per-row and total orbit counts](all-orbits/README.md)
+
+For fixed catalogue labels, the realization classes are also known over every finite field. [Label-preserving counts and automorphism factors](labelled/README.md)
