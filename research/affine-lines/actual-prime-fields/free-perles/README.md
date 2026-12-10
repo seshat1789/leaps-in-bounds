@@ -46,3 +46,5 @@ Run `python replay.py` with standard Python 3 and assertions enabled. To compare
 OpenAI Codex prepared this certificate with an independent GPT-6.2 Astra check. The nine-point configuration and its quadratic constraint are classical. [Perles configuration in the literature](https://arxiv.org/abs/2408.09370)
 
 For a fixed realization over any finite field admitting it, the number of free positions is known exactly. [Count, small-characteristic exceptions and replay](finite-count/README.md)
+
+Identifying unlabelled ten-point sets up to projective linear transformations gives a separate orbit count. [Projective orbits and stabilizer proof](orbits/README.md)
