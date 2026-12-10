@@ -3,7 +3,8 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const assert = require("node:assert/strict");
-const rows = new Map(JSON.parse(fs.readFileSync(path.join(__dirname, "rows.json"), "utf8")));
+const input = process.argv[2] === "-" ? 0 : path.join(__dirname, "rows.json");
+const rows = new Map(JSON.parse(fs.readFileSync(input, "utf8")));
 
 const triples = [];
 const pairs = [];
