@@ -44,3 +44,5 @@ OpenAI Codex prepared the classification. A separate GPT-6.2 Astra researcher in
 The nine additional positions in characteristic 2 and six in characteristic 5 realize exactly five additional catalogue types. [Catalogue rows and certificate](exceptional/README.md)
 
 Accounting for repeated Perles deletions gives the number of literal unlabelled ten-point subsets of each type in the whole projective plane. [Whole-plane counts and PG(2,4) enumeration](subsets/README.md)
+
+There are 24 simple abstract extension types in the full catalogue. Three are impossible over every field. [Three obstructions, exhaustive construction and catalogue scan](obstructions/README.md)
