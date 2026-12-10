@@ -48,3 +48,5 @@ Accounting for repeated Perles deletions gives the number of literal unlabelled 
 There are 24 simple abstract extension types in the full catalogue. Three are impossible over every field. [Three obstructions, exhaustive construction and catalogue scan](obstructions/README.md)
 
 Row 6797 has five Perles deletions and one unlabelled projective orbit. Its projective stabilizer has order 10 or 20 depending on the characteristic. [Group action and proof](five-deletions/README.md)
+
+The complete unlabelled projective orbit table counts all 21 field-realizable rows over each finite field. [Per-row and total orbit counts](all-orbits/README.md)

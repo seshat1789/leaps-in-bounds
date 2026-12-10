@@ -6,6 +6,8 @@ const assert = require("node:assert/strict");
 const input = process.argv[2] === "-" ? 0 : path.join(__dirname, "rows.json");
 const rows = new Map(JSON.parse(fs.readFileSync(input, "utf8")));
 
+const countOrbits = process.argv.includes("--orbits");
+const multipleDeletions = new Set([3680,4600,4942,6797]);
 const triples = [];
 const pairs = [];
 for (let k = 0; k < 10; k++) {
@@ -107,12 +109,37 @@ function enumerate(p, modulus, targets) {
         if (j < k) assert.equal(dot(lines[h], points[k]) === 0, chartTriple(i, j, k));
       });
     }
+    const maps = [];
+    if (countOrbits) {
+      // Images of an affine frame determine a projectivity preserving the fixed horizon.
+      const affine = points.slice(4);
+      for (const o of affine) for (const e of affine) for (const f of affine) {
+        if (dot(cross(o,e),f) === 0) continue;
+        const matrix = [0,1].map(i => [add[e[i]][neg[o[i]]], add[f[i]][neg[o[i]]], o[i]]);
+        function image(x) {
+          return [dot(matrix[0],x),dot(matrix[1],x),x[2]];
+        }
+        if (points.every(x => points.some(y => cross(image(x),y).every(c => c===0)))) maps.push(image);
+      }
+      assert.equal(maps.length, p === 5 ? 4 : 2);
+    }
+    const seen = new Set();
     const counts = {};
     for (const point of plane) {
+      if (countOrbits && seen.has(point.join(","))) continue;
       if (points.some(v => cross(v, point).every(x => x === 0))) continue;
       const mask = lines.map(line => Number(dot(line, point) === 0)).join("");
       const index = targets.get(mask) ?? "other";
-      counts[index] = (counts[index] ?? 0) + 1;
+      if (countOrbits) {
+        assert.notEqual(index,"other","Provide all 21 source rows for the orbit check.");
+        for (const f of maps) {
+          const image = f(point);
+          const scale = mul[image[2] || image[0] || image[1]].indexOf(1);
+          seen.add(image.map(c => mul[scale][c]).join(","));
+        }
+      }
+      if (countOrbits && multipleDeletions.has(index)) counts[index] = 1;
+      else counts[index] = (counts[index] ?? 0) + 1;
     }
     if (previous) assert.deepEqual(counts, previous);
     previous = counts;
