@@ -1,0 +1,93 @@
+{
+  "checks": [
+    {
+      "command": "python verify.py",
+      "result": {
+        "global_checks": {
+          "LP bounds": 57903,
+          "LP leaves": 377,
+          "LP rounds": 1518,
+          "local leaves": 1,
+          "multipliers": 864521,
+          "occupancies": 74613,
+          "operations": 1645945,
+          "pair leaves": 5799,
+          "splits": 158,
+          "support rows": 37536,
+          "symmetry images": 35506,
+          "trees": 6019,
+          "trims": 1638469
+        },
+        "local": {
+          "contacts": 30,
+          "denominator": 1000000000,
+          "directions": 96,
+          "max_numerator": 956648433,
+          "walls": 9
+        }
+      },
+      "seconds": 10.25
+    },
+    {
+      "command": "python independent.py",
+      "result": {
+        "dual_margin": 43380682,
+        "forks": 158,
+        "largest_local_error": 59,
+        "local_3": 1,
+        "lp_refutations": 377,
+        "lp_updates": 1141,
+        "metric_floor": 4308784949,
+        "occupancies": 74613,
+        "pair_leaves": 5799,
+        "records": 6019,
+        "symmetric_masks": 35506,
+        "trims": 1638469
+      },
+      "seconds": 63.328
+    },
+    {
+      "command": "python faults.py",
+      "result": {
+        "rejected": 21,
+        "tests": [
+          "truncated",
+          "trailing",
+          "self comparison",
+          "noninteger tag",
+          "unknown tag",
+          "unoccupied label",
+          "distant pair",
+          "overstated trim",
+          "incomplete fork",
+          "invalid split axis",
+          "wrong local case",
+          "premature local case",
+          "empty dual",
+          "negative multiplier",
+          "false supporting plane",
+          "unknown row",
+          "unknown target",
+          "missing local tree",
+          "zero objective",
+          "negative weight",
+          "noninteger weight"
+        ]
+      },
+      "seconds": 4.5
+    }
+  ],
+  "python": "3.12.14",
+  "sha256": {
+    "PROOF.md": "73ad02508f42a4d5dca4cfd81b89a39aa0ffb392af71dc367ff9028559595751",
+    "README.md": "d92c744cfdcdc894be80cb0ffdb0ade9d886b1e6b6c70924d3287b6ce95384ef",
+    "algebra.py": "9f2e3bde6080d08cf2c76261a91d8160ab79ad86c9a0656f9528865c950e4ed1",
+    "cover.json.xz": "c7e925e417d9339446b36001fb5a77956d6b49436b23c5ce2768d34092caa170",
+    "faults.py": "fbba72cfccb3054e925dfee4862e5c61a6a4b0fafec79b3785398ea5cbc01321",
+    "independent.py": "613629a1f02a7b784f486092b93a8a7c4bcefca8ea9c5a92c78afd4af512d590",
+    "local_audit.py": "2b96ec8ecf97efacddb2671e10f29674dfcab6d742f89d68b103a37170a4235e",
+    "local_check.py": "ceef9395531affd33af4f1287bf6dff22b35c75472ba70f8549f7b9bca0ac836",
+    "verify.py": "bedec8184ddcfac647abe0f2d98411d65a071d393f33519f2917e4b6f93e1096",
+    "weights.json": "2ef07f312174c93359e1dbde46bad4d51460c52764ec585ae8d4de13c9ea5ad1"
+  }
+}
