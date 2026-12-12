@@ -1,0 +1,30 @@
+{
+  "compiler": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "checker_sha256": "671b5b0594e0d254be960607d185eff8048f878e5aa616d1b549fec0649978dd",
+  "manifest_sha256": "ddaca28ad18ad1861280df06b687a0fd341f80cbafe652992c3b995e946cd5d9",
+  "runs": [
+    {
+      "step": "DiskCertificates.txt",
+      "exit": 0,
+      "seconds": 47.2
+    },
+    {
+      "step": "Triangle20.txt",
+      "exit": 0,
+      "seconds": 36.7
+    },
+    {
+      "step": "Triangle20Proof.txt",
+      "exit": 0,
+      "seconds": 450.9
+    },
+    {
+      "step": "kernel.txt",
+      "exit": 0,
+      "seconds": 116.6
+    }
+  ],
+  "lower_axioms": "'T20.lower_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "errors": {}
+}
