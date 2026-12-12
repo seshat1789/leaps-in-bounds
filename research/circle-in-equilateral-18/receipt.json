@@ -1,0 +1,108 @@
+{
+  "checks": [
+    {
+      "command": "python verify.py",
+      "result": {
+        "global_checks": {
+          "LP bounds": 23886,
+          "LP leaves": 82,
+          "LP rounds": 699,
+          "local leaves": 1,
+          "multipliers": 283362,
+          "occupancies": 170544,
+          "operations": 941239,
+          "pair leaves": 7513,
+          "splits": 209,
+          "support rows": 16140,
+          "symmetry images": 43785,
+          "trees": 7387,
+          "trims": 932817
+        },
+        "local": {
+          "ceilings": {
+            "1": 153,
+            "10": 5,
+            "11": 6,
+            "12": 2536,
+            "13": 2,
+            "14": 5,
+            "15": 2213,
+            "16": 2,
+            "17": 12,
+            "18": 6,
+            "2": 1170,
+            "4": 3,
+            "7": 5,
+            "8": 10,
+            "9": 3
+          },
+          "directions": 90
+        }
+      },
+      "seconds": 5.156
+    },
+    {
+      "command": "python independent.py",
+      "result": {
+        "dual_margin": "47297660237530383079625/256",
+        "forks": 209,
+        "largest_local_error": 14898,
+        "local_1": 1,
+        "lp_refutations": 82,
+        "lp_updates": 617,
+        "metric_floor": 4661012155825700,
+        "occupancies": 170544,
+        "pair_leaves": 7513,
+        "records": 7387,
+        "symmetric_masks": 43785,
+        "trims": 932817
+      },
+      "seconds": 26.844
+    },
+    {
+      "command": "python faults.py",
+      "result": {
+        "rejected": 23,
+        "tests": [
+          "truncated",
+          "trailing",
+          "self comparison",
+          "noninteger tag",
+          "unknown tag",
+          "unoccupied label",
+          "distant pair",
+          "overstated trim",
+          "incomplete fork",
+          "invalid split axis",
+          "wrong local case",
+          "premature local case",
+          "empty dual",
+          "negative multiplier",
+          "false supporting plane",
+          "unknown row",
+          "unknown target",
+          "missing local tree",
+          "zero objective",
+          "negative weight",
+          "noninteger weight",
+          "extra row",
+          "missing objective"
+        ]
+      },
+      "seconds": 2.969
+    }
+  ],
+  "python": "3.12.14",
+  "sha256": {
+    "PROOF.md": "f49ecd2af0ae58e1dbd768874bfcf81d29ca50d0863ddc418ab36831c5a0dcf2",
+    "README.md": "3cd370dc336636a71dbd29580375709f9176f80219218efcaa405b4338fe27da",
+    "construction.py": "fa8be417070a075f4db51f10703bf456b470293b6eab47f3331c238de5e7486d",
+    "contact_system.py": "8453aab731a5d622576fdaa299924585f16b69c29221cfdca5d1337171abc836",
+    "cover.json.xz": "9f20d9fd45f287b77a26a7588f419e9905ad1c5c9ebeb3e2cd1a000898fef6f0",
+    "faults.py": "c534cd530bce54d8bffc0dc644942a14664ee33f981149f7f99e15d79af6d3ed",
+    "independent.py": "a8895b4e6c9d842de39b4bc236e110b1f9ffc436fda0b0643c0aa393a6371b6e",
+    "local_check.py": "e251034120bd66fd1c687395b9266f761940104fdc30fbbdc05956198f3e6a96",
+    "verify.py": "be455d95f01e0df9c504798daf645e9ddbaa94610c1e2cfd29d4293c97b21c38",
+    "weights.json": "c25b1b72b0e7e0d4eb58d63f6d35fcd8225d5dbd96e03eb9b9fe6c0d7b7c1f8c"
+  }
+}
