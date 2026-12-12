@@ -1,0 +1,101 @@
+{
+  "bridge": {
+    "output": {
+      "additional_bisections": 31,
+      "ball_radius": "1/1000000000000000000000000000000000",
+      "certified_margin": "3883856537929228211497409963965275854585922852132785806638468158151241483309/8227522786606030210774845912786752524913679328167899316743045120000000000000000000000000000000000000000000000",
+      "coordinates": 31,
+      "largest_coordinate_deviation_bound": "4343666248676801999277435948821476670327756476035113510104576961848758516691/8227522786606030210774845912786752524913679328167899316743045120000000000000000000000000000000000000000000000",
+      "limiting_coordinate": "15.u",
+      "side_bracket": [
+        "118833646121698988249671811565735384597/24178516392292583494123520000000000000",
+        "475334584486795952998687246262941538389/96714065569170333976494080000000000000"
+      ],
+      "status": "contained"
+    },
+    "rejections": [
+      {
+        "expected": "disjoint",
+        "original": "center = system.enclosure()",
+        "replaced": "center = list(system.enclosure());center[0]+=Fraction(1,10**24)"
+      }
+    ],
+    "sha256": "66a805dc50a624d52c2ccb42d2e266cee243c192d8362668a564be793fbe0bb8"
+  },
+  "degree": {
+    "output": {
+      "characteristic_polynomial_of_Y_ascending": [
+        108,
+        -207,
+        -30,
+        1
+      ],
+      "cubic_residues_mod_5": [
+        3,
+        4,
+        3,
+        1,
+        4
+      ],
+      "degree": 6,
+      "isolating_interval_open": [
+        "100160729491719/500000000000000",
+        "200321458983439/1000000000000000"
+      ],
+      "minimal_polynomial_ascending": [
+        27,
+        -486,
+        3555,
+        -13500,
+        27876,
+        -29232,
+        11776
+      ],
+      "norm_of_Y": -108
+    },
+    "rejections": [
+      {
+        "expected": "unexpected primitive separation polynomial",
+        "original": "3**(2*j-k)",
+        "replaced": "4**(2*j-k)"
+      }
+    ],
+    "sha256": "d3424b64a4e3f3c8dddcb1b7610dd62385040fafc3c3a9bbcdc52f262ec1a15a"
+  },
+  "radical_audit": {
+    "output": {
+      "contact_lifts_at_positive_root": 1,
+      "eliminant_in_g_ascending": [
+        -2096,
+        -3328,
+        -3188,
+        -2800,
+        -680,
+        572,
+        454,
+        308,
+        115,
+        24,
+        9
+      ],
+      "pair_signs_checked": 240,
+      "positive_roots": 1,
+      "resultant_multiplier": "262144",
+      "sites_per_frame": 16,
+      "wall_signs_checked": 96
+    },
+    "rejections": [
+      {
+        "expected": "spurious radical lift",
+        "original": "X=(A+3*u*u-B)/(6*u)",
+        "replaced": "X=-(A+3*u*u-B)/(6*u)"
+      },
+      {
+        "expected": "distance",
+        "original": "(Q(119,100),Q(119,100))",
+        "replaced": "(Q(1,100),Q(1,100))"
+      }
+    ],
+    "sha256": "bf0d661379fa72038679a86b3ea301e1eb142748f98ef98b629eb762ac08c069"
+  }
+}
