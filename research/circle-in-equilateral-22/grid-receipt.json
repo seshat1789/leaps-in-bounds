@@ -1,0 +1,60 @@
+{
+  "census": {
+    "archived_proofs": 20,
+    "by_frame": {
+      "46136691": [
+        {
+          "extra_cells": [
+            7,
+            9
+          ],
+          "mask": 46137331
+        }
+      ],
+      "35437574015": [
+        {
+          "extra_cells": [
+            7,
+            16
+          ],
+          "mask": 35437639679
+        }
+      ],
+      "38690143743": [
+        {
+          "extra_cells": [
+            9,
+            16
+          ],
+          "mask": 38690209791
+        }
+      ]
+    },
+    "excluded": 357,
+    "masks": 360,
+    "representatives": 64,
+    "survivors": [
+      46137331,
+      35437639679,
+      38690209791
+    ]
+  },
+  "local": {
+    "closed_radius": "1/20",
+    "final_max_numerator": 819699449,
+    "scale": 1073741824,
+    "signed_directions": 204,
+    "sweeps": 33
+  },
+  "tree": {
+    "height": 4,
+    "linear_batches": 31,
+    "local": 1,
+    "lp_closed": 1,
+    "multipliers": 22361,
+    "nodes": 11,
+    "pair_operations": 32323,
+    "splits": 5,
+    "trim_closed": 4
+  }
+}

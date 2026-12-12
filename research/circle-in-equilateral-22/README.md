@@ -31,6 +31,19 @@ fixed they must occupy opposite cages, and the choices in those cages
 are independent. Other packings outside the certified neighborhood may
 exist. The radius is sufficient and has not been optimized.
 
+## From cells to a unique frame
+
+The [six-grid argument](grid.md) removes the displacement hypothesis for a
+specific class of packings. Subdivide the triangle of centers into 36
+equilateral cells. If 20 specified cells are occupied, all twenty frame
+sites are forced, up to a symmetry of the board. The other two cells and
+the two closed cages follow. No tangencies or symmetry are required as
+input. The proof includes all choices of the other two occupied cells.
+
+Run `python -B verify_grid.py` and `python -B mutate_grid.py` for the
+[grid receipt](grid-receipt.json) and rejection tests. The proof uses
+the local radius below and the [exact cage labels](grid-cages.md).
+
 ## Replay
 
 From this directory run `python -B replay.py` with Python 3.11 or newer.
