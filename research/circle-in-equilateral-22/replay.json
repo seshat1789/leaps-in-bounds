@@ -1,0 +1,50 @@
+{
+  "arcs": "P        left=(2, 9, 14) right=(1, 10, 21)\nT        left=(14, 16, 18, 19) right=(7, 13, 16, 21)\nV        left=(9, 16) right=(10, 16)\nPT       left=(14,) right=(21,)\nTV       left=(16,) right=(16,)\nPV       left=(9,) right=(10,)\ninterior left=() right=()\nFixed-frame board exhaustion, arc clearance and component separation passed.",
+  "construction": {
+    "loose_sites_cartesian_from_base_midpoint": {
+      "3": [
+        "-1",
+        "5/4"
+      ],
+      "5": [
+        "1",
+        "5/4"
+      ]
+    },
+    "pairs_checked": 231,
+    "unit_contacts": 31,
+    "unit_separation_triangle_side_open": [
+      "40166575107393895419/7205759403792793600",
+      "2008328755369694771/360287970189639680"
+    ],
+    "unit_triangle_separation_open": [
+      "360287970189639680/2008328755369694771",
+      "7205759403792793600/40166575107393895419"
+    ],
+    "wall_incidences": 16
+  },
+  "local": {
+    "closed_radius": "1/20",
+    "final_max_numerator": 819699449,
+    "scale": 1073741824,
+    "signed_directions": 204,
+    "sweeps": 33
+  },
+  "negative_controls": {
+    "negative_weight": "row 0: expected 47 nonnegative integers",
+    "one_lost_direction": "expected 204 rows",
+    "overstate_radius": "no contraction at sweep 2",
+    "reverse_rows": "no contraction at sweep 1",
+    "understate_scale": "no contraction at sweep 1",
+    "zero_all_weights": "no contraction at sweep 1"
+  },
+  "stress": {
+    "inverse_inf_bound": 14,
+    "min_weight_lower_millionths": 9999,
+    "minor": 40,
+    "radius_open": "1/136136",
+    "rows": 47,
+    "total_weight_over_min_bound": 2431
+  },
+  "stress_matrix": "{\n  \"pairs\": 31,\n  \"walls\": 16,\n  \"columns\": 40,\n  \"enclosures_checked\": 1880,\n  \"frame_labels_in_xy_order\": [\n    1,\n    2,\n    4,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22\n  ]\n}"
+}

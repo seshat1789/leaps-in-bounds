@@ -1,0 +1,10 @@
+{
+  "checker_exit": 0,
+  "checker_sha256": "671b5b0594e0d254be960607d185eff8048f878e5aa616d1b549fec0649978dd",
+  "checkout": "23affb42e8931919f3fd8fb55c8f5c6eae10157e",
+  "compilation_exit": 0,
+  "errors": {},
+  "source_sha256": "1ffad5d53e4ca98f7dda3b1ebcd6d552d3f874b262b38990e47a0fb83a8b252a",
+  "statement_sha256": "ad06c71e2b4bbc39a001b663e8f9b992bafb3572203639ee397b4dc63d78735c",
+  "toolchain": "leanprover/lean4:v4.36.0"
+}
