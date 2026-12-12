@@ -1,0 +1,234 @@
+{
+  "checks": [
+    {
+      "command": "python verify.py",
+      "result": {
+        "global_checks": {
+          "LP bounds": 6543,
+          "LP leaves": 10,
+          "LP rounds": 184,
+          "local leaves": 5,
+          "multipliers": 87302,
+          "occupancies": 497420,
+          "operations": 131138,
+          "pair leaves": 1773,
+          "splits": 68,
+          "support rows": 4072,
+          "symmetry images": 10084,
+          "trees": 1720,
+          "trims": 129108
+        },
+        "local": {
+          "frames": [
+            {
+              "denominator": 100000000000000000,
+              "directions": 72,
+              "max_numerator": 85763239556445912
+            },
+            {
+              "denominator": 100000000000000000,
+              "directions": 72,
+              "max_numerator": 56248581945082018
+            }
+          ],
+          "max_overlap": 8
+        }
+      },
+      "seconds": 1.703
+    },
+    {
+      "command": "python independent.py",
+      "result": {
+        "dual_margins": [
+          14236760600373932,
+          43751418423644065
+        ],
+        "forks": 68,
+        "largest_local_error": 147,
+        "largest_template_overlap": 8,
+        "local_3": 1,
+        "local_8": 2,
+        "local_9": 2,
+        "lp_refutations": 10,
+        "lp_updates": 174,
+        "metric_floor": 5020197434,
+        "occupancies": 497420,
+        "pair_leaves": 1773,
+        "records": 1720,
+        "symmetric_masks": 10084,
+        "trims": 129108
+      },
+      "seconds": 3.297
+    },
+    {
+      "command": "python faults.py",
+      "result": {
+        "rejected": 27,
+        "tests": [
+          "truncated",
+          "trailing",
+          "self comparison",
+          "noninteger tag",
+          "unknown tag",
+          "unoccupied label",
+          "distant pair",
+          "overstated trim",
+          "incomplete fork",
+          "invalid split axis",
+          "wrong local case 0",
+          "premature local case 0",
+          "wrong local case 1",
+          "premature local case 1",
+          "empty dual",
+          "negative multiplier",
+          "false supporting plane",
+          "unknown row",
+          "unknown target",
+          "missing local tree",
+          "zero objective 0",
+          "negative weight 0",
+          "noninteger weight 0",
+          "zero objective 1",
+          "negative weight 1",
+          "noninteger weight 1",
+          "duplicated orientation"
+        ]
+      },
+      "seconds": 1.64
+    },
+    {
+      "command": "python cage.py",
+      "result": [
+        {
+          "circle_candidates": 94,
+          "corners": 3,
+          "frame": 0,
+          "guards": [
+            4,
+            5,
+            10
+          ],
+          "retained_pairs": 7,
+          "wall_candidates": 46
+        },
+        {
+          "circle_candidates": 96,
+          "corners": 3,
+          "frame": 1,
+          "guards": [
+            4,
+            5,
+            10
+          ],
+          "retained_pairs": 7,
+          "wall_candidates": 46
+        }
+      ],
+      "seconds": 0.11
+    },
+    {
+      "command": "python cage_alt.py",
+      "result": [
+        {
+          "free_box_radius": "1/100",
+          "leaves_inside_expansion": 15,
+          "leaves_outside_board": 21,
+          "leaves_strictly_in_disk": 79,
+          "outer_scale": "2",
+          "vertex_contacts": [
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              4,
+              10,
+              11
+            ],
+            [
+              5,
+              10
+            ]
+          ]
+        },
+        {
+          "free_box_radius": "1/100",
+          "leaves_inside_expansion": 15,
+          "leaves_outside_board": 21,
+          "leaves_strictly_in_disk": 85,
+          "outer_scale": "2",
+          "vertex_contacts": [
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              4,
+              10,
+              14
+            ],
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ],
+      "seconds": 0.093
+    },
+    {
+      "command": "python polynomial.py",
+      "result": {
+        "ascending": [
+          -2096,
+          -3328,
+          -3188,
+          -2800,
+          -680,
+          572,
+          454,
+          308,
+          115,
+          24,
+          9
+        ],
+        "isolating_interval": [
+          "162476357/100000000",
+          "81238179/50000000"
+        ],
+        "variable": "g = L - 3"
+      },
+      "seconds": 0.078
+    },
+    {
+      "command": "python degree.py",
+      "result": {
+        "degree": 10,
+        "prime": 43
+      },
+      "seconds": 0.063
+    }
+  ],
+  "python": "3.12.14",
+  "sha256": {
+    "PROOF.md": "b9113fe7528470115f141eb0725aea401159537a0ef12068f55d0f91d94aa7bf",
+    "README.md": "3c62e9989385e4605809dacb200279a90278154de055fbb1b4b1b3fe11dd2260",
+    "alternate.py": "0ea51bc2782d753094415688065cff45d5866dd2bbc6cf4eb155597f4ca06df4",
+    "cage.py": "d5f18674a86808493b227992d96f08adfa35ba53147a5f99563ed19eaf122507",
+    "cage_alt.py": "4026e41e4b08d524dea16ce0b623a81350c15b3eab96d2ef5a1cd7e4b47bb8f0",
+    "compare.py": "2bf63674add29de2722914cf1cebc8098fa76c5d966ac608b2a6702a5f32f56c",
+    "construction.py": "1791e5a27333806bac92d9c38880360a110502983840341977d370acef7c268a",
+    "cover.json.xz": "dab8820eb34a6d3c4727d0c80130601e4e55ac88fd61d7139eea9e78744368be",
+    "degree.py": "7bdfcfa44eb0e66746b35ab12c84bf0f89f088a6c1029771e3ce5b377ee8cb38",
+    "faults.py": "ccd5819744900cec8147ad6bdee72dcad68466ff81a02f477a095b9d6755eb6e",
+    "frames.svg": "9b4c83cfe0fc233537a6ef2f54c277c395a9a250ae9cc1a548bfa42bc138f9cc",
+    "independent.py": "6d78b01afd1e10d47c383bf4dadbe338e11cae7c76295f644bb551435c53ad19",
+    "local_check.py": "8d5d6150d2a898f7ad08bb3d367e2cc8431197966510cf52957179b56409f207",
+    "plot.py": "d1297d09fb5d9c319ee1a03f42380aeefeef788dad183106fdcf986ddb464796",
+    "polynomial.py": "819f18b78ca193990ad96b098c7c04c12b5532858337496973c7c2747dbd48db",
+    "verify.py": "63ba270e9c8d3e715edaff7d4817db5e70865d85d4e8a6adeaf3aa3cbd9fd722",
+    "weights.json": "318f077cc8a9e67e534cf6fa88b76ad62dbab251bfd356d12154e0506f939450"
+  }
+}
