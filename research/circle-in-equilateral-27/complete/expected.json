@@ -1,0 +1,44 @@
+[
+  {
+    "id": "circle-in-equilateral-27-research-upper",
+    "statementModule": "LeapsInBounds.Statements.CircleInTriangle",
+    "statement": "LeapsInBounds.CircleInTriangle.RadicalUpperBound",
+    "args": [
+      27,
+      [
+        [
+          12,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      1
+    ],
+    "proofModule": "LeapsInBounds.Proofs.DiskCertificates",
+    "theorem": "Disk27.upper_twenty_seven"
+  },
+  {
+    "id": "circle-in-equilateral-27-research-lower",
+    "statementModule": "LeapsInBounds.Statements.CircleInTriangle",
+    "statement": "LeapsInBounds.CircleInTriangle.RadicalLowerBound",
+    "args": [
+      27,
+      [
+        [
+          12,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      1
+    ],
+    "proofModule": "LeapsInBounds.Proofs.Packing27.Conclusion",
+    "theorem": "K27.lower_twenty_seven"
+  }
+]
