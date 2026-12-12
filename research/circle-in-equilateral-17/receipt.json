@@ -1,0 +1,136 @@
+{
+  "checks": [
+    {
+      "command": "python verify.py",
+      "result": {
+        "forks": 6,
+        "images": 1623,
+        "local": [
+          {
+            "contacts": 26,
+            "denominator": 1000000000,
+            "directions": 78,
+            "max_numerator": 946460070,
+            "points": 16,
+            "walls": 8
+          },
+          {
+            "contacts": 27,
+            "denominator": 1000000000,
+            "directions": 84,
+            "max_numerator": 946450270,
+            "points": 17,
+            "walls": 9
+          },
+          {
+            "contacts": 29,
+            "denominator": 1000000000,
+            "directions": 84,
+            "max_numerator": 846510656,
+            "points": 17,
+            "walls": 8
+          }
+        ],
+        "pairs": 282,
+        "partial_omissions": 81604,
+        "records": 279,
+        "sha256": {
+          "cover.json.gz": "f54fb145fc8abb8e4b7d9b12a9091c453df718c119778ac35cb04aba373d1cdb",
+          "weights.json": "b92e7e9936307c6670b581c8448eb628a351cc7262ed4ccd23c5ecc5ad6f7a7b"
+        },
+        "shape_1": 1,
+        "shape_12": 1,
+        "shape_6": 1,
+        "trims": 155679
+      },
+      "seconds": 1.344
+    },
+    {
+      "command": "python independent.py cover.json.gz",
+      "result": {
+        "forks": 6,
+        "largest_local_error": 1692,
+        "limit": 9590275154,
+        "local_1": 1,
+        "local_12": 1,
+        "local_6": 1,
+        "occupancies": 319770,
+        "pair_leaves": 282,
+        "records": 279,
+        "symmetric_masks": 1623,
+        "trims": 155679
+      },
+      "seconds": 5.422
+    },
+    {
+      "command": "python local_audit.py",
+      "result": [
+        {
+          "contacts": 26,
+          "denominator": 1000000000,
+          "directions": 78,
+          "figure": "A",
+          "maximum_numerator": 946460070,
+          "points": 16,
+          "walls": 8
+        },
+        {
+          "contacts": 27,
+          "denominator": 1000000000,
+          "directions": 84,
+          "figure": "B",
+          "maximum_numerator": 946450270,
+          "points": 17,
+          "walls": 9
+        },
+        {
+          "contacts": 29,
+          "denominator": 1000000000,
+          "directions": 84,
+          "figure": "C",
+          "maximum_numerator": 846510656,
+          "points": 17,
+          "walls": 8
+        }
+      ],
+      "seconds": 0.156
+    },
+    {
+      "command": "python faults.py",
+      "result": {
+        "rejected": 16,
+        "tests": [
+          "truncated",
+          "trailing",
+          "reserved tag",
+          "same cell",
+          "missing label",
+          "outside cut",
+          "forged conflict",
+          "overstated cut",
+          "missing fork child",
+          "wrong neighborhood 6",
+          "wrong neighborhood 1",
+          "missing obstruction",
+          "missing dual 0",
+          "missing dual 1",
+          "missing dual 2",
+          "negative multiplier"
+        ]
+      },
+      "seconds": 0.703
+    }
+  ],
+  "python": "3.12.14",
+  "sha256": {
+    "PROOF.md": "89f2a57e1a0b56d9bf2add8cdb1754a67e32bde24d1a9ca8083f1bb0acbf757a",
+    "README.md": "f72800b6600a9524f3e03b070a1399ce2a3b6fb18b3bbb3d1576ed552058a8bd",
+    "cover.json.gz": "f54fb145fc8abb8e4b7d9b12a9091c453df718c119778ac35cb04aba373d1cdb",
+    "faults.py": "e328c8bb58c75885b161f91aeb149a027937d5618e3331d4932e71979a8c1f7f",
+    "independent.py": "8ca6c1cfea7356f894c3690a54837627b1f830d9212db9dfd419e77a66cc30f6",
+    "local_audit.py": "0f081211a97e078af6532f2b44b78ec5765872747d392a7a42821cda209cf424",
+    "local_check.py": "ac1f1f4e589ae7a4feefb5ef270987dc99d4c9a132eec9c523bc2671448d6102",
+    "verify.py": "32702dc3733c448eb529d3afcd0554c73c713f711008b716cfcfec037a6f8259",
+    "weights.json": "b92e7e9936307c6670b581c8448eb628a351cc7262ed4ccd23c5ecc5ad6f7a7b"
+  }
+}
