@@ -1,0 +1,3 @@
+{'fullLayers': 8, 'orderedDesigns': 48, 'headRelabelingOrbits': [48]}
+{'allSignAssignments': 192, 'headTailOrbits': [48, 144], 'tailFrameSymmetries': 12}
+{'matchingStationCoreIndices': [1, 3], 'orbitSizes': [48, 144], 'antipodalPairCounts': [302, 238], 'maximaByNumberOfDesignatedPairs': [508, 532, 556, 580, 604]}

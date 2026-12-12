@@ -1,0 +1,45 @@
+{
+  "recordUnion": 776,
+  "withAntipodes": 840,
+  "integerCoreParent": 624,
+  "withShell582": 1332,
+  "recordConflictEdges": 1410,
+  "expandedConflictEdges": 7270,
+  "recordComponentVertices": [
+    128,
+    128,
+    216
+  ],
+  "isolates": 368,
+  "expandedCliqueSizes": {
+    "1": 65,
+    "2": 350,
+    "3": 189
+  },
+  "outsidersAfterPropagation": 17,
+  "maximum": 604,
+  "labelledMaxima": 8,
+  "isometryClasses": 4,
+  "recordAndMixedInvariants": [
+    [
+      19704,
+      302,
+      22
+    ],
+    [
+      22904,
+      302,
+      14
+    ],
+    [
+      22840,
+      238,
+      15
+    ],
+    [
+      19640,
+      238,
+      23
+    ]
+  ]
+}

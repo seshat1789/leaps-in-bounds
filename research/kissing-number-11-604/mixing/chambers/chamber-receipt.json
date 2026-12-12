@@ -1,0 +1,343 @@
+{
+  "archive_sha256": "61b3a572ad194a3b97d8bcae8694d57ae676328a81ef0e4db95e57a2c9d44f37",
+  "source_rows": 604,
+  "tail_columns": [
+    1,
+    6,
+    8
+  ],
+  "rank_census": [
+    [
+      [
+        0,
+        5760
+      ],
+      [
+        1,
+        25344
+      ],
+      [
+        2,
+        9216
+      ]
+    ],
+    [
+      [
+        0,
+        5760
+      ],
+      [
+        1,
+        25344
+      ],
+      [
+        2,
+        9216
+      ]
+    ]
+  ],
+  "chambers": [
+    {
+      "frame": [
+        [
+          -2,
+          -2,
+          -1
+        ],
+        [
+          -2,
+          1,
+          2
+        ],
+        [
+          -1,
+          2,
+          -2
+        ]
+      ],
+      "head_case": 0,
+      "rational_vertices": 1616,
+      "initial_at_or_above": 0,
+      "final_vertices": 1616,
+      "equal": 0
+    },
+    {
+      "frame": [
+        [
+          -2,
+          -2,
+          -1
+        ],
+        [
+          -2,
+          1,
+          2
+        ],
+        [
+          -1,
+          2,
+          -2
+        ]
+      ],
+      "head_case": 1,
+      "rational_vertices": 1472,
+      "initial_at_or_above": 0,
+      "final_vertices": 1472,
+      "equal": 0
+    },
+    {
+      "frame": [
+        [
+          -2,
+          -2,
+          -1
+        ],
+        [
+          -2,
+          1,
+          2
+        ],
+        [
+          -1,
+          2,
+          -2
+        ]
+      ],
+      "head_case": 2,
+      "rational_vertices": 867,
+      "initial_at_or_above": 0,
+      "final_vertices": 867,
+      "equal": 0
+    },
+    {
+      "frame": [
+        [
+          -2,
+          -2,
+          1
+        ],
+        [
+          -2,
+          1,
+          -2
+        ],
+        [
+          -1,
+          2,
+          2
+        ]
+      ],
+      "head_case": 0,
+      "rational_vertices": 1783,
+      "initial_at_or_above": 1,
+      "final_vertices": 1802,
+      "equal": 1
+    },
+    {
+      "frame": [
+        [
+          -2,
+          -2,
+          1
+        ],
+        [
+          -2,
+          1,
+          -2
+        ],
+        [
+          -1,
+          2,
+          2
+        ]
+      ],
+      "head_case": 1,
+      "rational_vertices": 918,
+      "initial_at_or_above": 1,
+      "final_vertices": 986,
+      "equal": 1
+    },
+    {
+      "frame": [
+        [
+          -2,
+          -2,
+          1
+        ],
+        [
+          -2,
+          1,
+          -2
+        ],
+        [
+          -1,
+          2,
+          2
+        ]
+      ],
+      "head_case": 2,
+      "rational_vertices": 607,
+      "initial_at_or_above": 1,
+      "final_vertices": 661,
+      "equal": 1
+    },
+    {
+      "frame": [
+        [
+          -2,
+          -1,
+          -2
+        ],
+        [
+          -2,
+          2,
+          1
+        ],
+        [
+          -1,
+          -2,
+          2
+        ]
+      ],
+      "head_case": 0,
+      "rational_vertices": 1677,
+      "initial_at_or_above": 0,
+      "final_vertices": 1677,
+      "equal": 0
+    },
+    {
+      "frame": [
+        [
+          -2,
+          -1,
+          -2
+        ],
+        [
+          -2,
+          2,
+          1
+        ],
+        [
+          -1,
+          -2,
+          2
+        ]
+      ],
+      "head_case": 1,
+      "rational_vertices": 1532,
+      "initial_at_or_above": 0,
+      "final_vertices": 1532,
+      "equal": 0
+    },
+    {
+      "frame": [
+        [
+          -2,
+          -1,
+          -2
+        ],
+        [
+          -2,
+          2,
+          1
+        ],
+        [
+          -1,
+          -2,
+          2
+        ]
+      ],
+      "head_case": 2,
+      "rational_vertices": 951,
+      "initial_at_or_above": 0,
+      "final_vertices": 951,
+      "equal": 0
+    },
+    {
+      "frame": [
+        [
+          -2,
+          -1,
+          2
+        ],
+        [
+          -2,
+          2,
+          -1
+        ],
+        [
+          -1,
+          -2,
+          -2
+        ]
+      ],
+      "head_case": 0,
+      "rational_vertices": 2415,
+      "initial_at_or_above": 0,
+      "final_vertices": 2415,
+      "equal": 0
+    },
+    {
+      "frame": [
+        [
+          -2,
+          -1,
+          2
+        ],
+        [
+          -2,
+          2,
+          -1
+        ],
+        [
+          -1,
+          -2,
+          -2
+        ]
+      ],
+      "head_case": 1,
+      "rational_vertices": 1443,
+      "initial_at_or_above": 0,
+      "final_vertices": 1443,
+      "equal": 0
+    },
+    {
+      "frame": [
+        [
+          -2,
+          -1,
+          2
+        ],
+        [
+          -2,
+          2,
+          -1
+        ],
+        [
+          -1,
+          -2,
+          -2
+        ]
+      ],
+      "head_case": 2,
+      "rational_vertices": 907,
+      "initial_at_or_above": 0,
+      "final_vertices": 907,
+      "equal": 0
+    }
+  ],
+  "feasible_tail_signs": [
+    [
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ]
+  ],
+  "deepest_directions": 512,
+  "nearest_per_direction": 27
+}
