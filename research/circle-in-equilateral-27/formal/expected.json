@@ -1,0 +1,44 @@
+[
+  {
+    "id": "circle-in-equilateral-20-research-upper",
+    "statementModule": "LeapsInBounds.Statements.CircleInTriangle",
+    "statement": "LeapsInBounds.CircleInTriangle.RadicalUpperBound",
+    "args": [
+      20,
+      [
+        [
+          10,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      1
+    ],
+    "proofModule": "LeapsInBounds.Proofs.DiskCertificates",
+    "theorem": "Disk27.upper_twenty"
+  },
+  {
+    "id": "circle-in-equilateral-27-research-upper",
+    "statementModule": "LeapsInBounds.Statements.CircleInTriangle",
+    "statement": "LeapsInBounds.CircleInTriangle.RadicalUpperBound",
+    "args": [
+      27,
+      [
+        [
+          12,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      1
+    ],
+    "proofModule": "LeapsInBounds.Proofs.DiskCertificates",
+    "theorem": "Disk27.upper_twenty_seven"
+  }
+]
