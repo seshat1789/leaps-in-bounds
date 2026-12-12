@@ -1,0 +1,11 @@
+certificate-01.jsonl.xz {"cycle_records": 1402, "distinct_leaves_in_trees": 215650, "geometry_polytopes": 39, "leaves": 283528, "splits": 267721, "tree_records_k5": 94, "tree_records_k6": 11447, "witness_centers": 27}
+certificate-02.jsonl.xz {"cycle_records": 1402, "distinct_leaves_in_trees": 405027, "geometry_polytopes": 39, "leaves": 576530, "splits": 557925, "tree_records_k5": 94, "tree_records_k6": 14245, "witness_centers": 27}
+certificate-03.jsonl.xz {"cycle_records": 1402, "distinct_leaves_in_trees": 805342, "geometry_polytopes": 39, "leaves": 1225612, "splits": 1204588, "tree_records_k5": 94, "tree_records_k6": 16664, "witness_centers": 27}
+certificate-04.jsonl.xz {"cycle_records": 1402, "distinct_leaves_in_trees": 1131278, "geometry_polytopes": 39, "leaves": 1886140, "splits": 1864077, "tree_records_k5": 94, "tree_records_k6": 17703, "witness_centers": 27}
+certificate-05.jsonl.xz {"cycle_records": 1402, "distinct_leaves_in_trees": 1539765, "geometry_polytopes": 42, "leaves": 2977055, "splits": 2954212, "tree_records_k5": 94, "tree_records_k6": 18471, "witness_centers": 27}
+certificate-06.jsonl.xz {"cycle_records": 1402, "distinct_leaves_in_trees": 1814944, "geometry_polytopes": 45, "leaves": 3889784, "splits": 3866259, "tree_records_k5": 94, "tree_records_k6": 18531, "witness_centers": 27}
+certificate-07.jsonl.xz {"cycle_records": 1402, "distinct_leaves_in_trees": 1880246, "geometry_polytopes": 45, "leaves": 4658361, "splits": 4634828, "tree_records_k5": 94, "tree_records_k6": 18539, "witness_centers": 27}
+certificate-08.jsonl.xz {"cycle_records": 1402, "distinct_leaves_in_trees": 1896946, "geometry_polytopes": 45, "leaves": 4739298, "splits": 4715764, "tree_records_k5": 94, "tree_records_k6": 18540, "witness_centers": 27}
+{"cycle_records": 1402, "distinct_leaves_in_trees": 1896946, "forbidden_masks": 113616, "geometry_polytopes": 45, "leaves": 4739298, "splits": 4715764, "tree_records_k5": 94, "tree_records_k6": 18540, "witness_centers": 27}
+Uncovered (0, None)
+All 27-cell selections excluded.
